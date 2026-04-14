@@ -1,0 +1,801 @@
+name,distance,stellar_magnitude,planet_type,discovery_year,mass_multiplier,mass_wrt,radius_multiplier,radius_wrt,orbital_radius,orbital_period,eccentricity,detection_method
+KIC 3526061 b,1309.0,10.372,Gas Giant,2022,18.15,Jupiter,1.08,Jupiter,5.14,9.7,0.85,Radial Velocity
+Kepler-520 b,2035.0,12.798,Super Earth,2016,3.39,Earth,1.66,Earth,0.144,0.053935662,0.0,Transit
+TOI-2285 b,138.0,13.403,Super Earth,2021,19.5,Earth,1.74,Earth,0.1363,0.07474332,0.3,Transit
+Kepler-797 b,4290.0,14.751,Neptune-like,2016,5.35,Earth,2.17,Earth,0.181,0.07419576,0.0,Transit
+WASP-75 b,959.0,11.591,Gas Giant,2013,1.07,Jupiter,1.27,Jupiter,0.0375,0.0068446267,0.0,Transit
+HIP 70849 b,78.0,10.421,Gas Giant,2009,9.0,Jupiter,1.12,Jupiter,20.25,47.5,0.72,Radial Velocity
+Kepler-425 b,2109.0,14.845,Gas Giant,2014,0.25,Jupiter,0.978,Jupiter,0.0464,0.010403832,0.33,Transit
+WASP-81 b,1300.0,12.469,Gas Giant,2017,0.729,Jupiter,1.429,Jupiter,0.03908,0.0073921974,0.066,Transit
+HATS-50 b,2468.0,14.045,Gas Giant,2017,0.39,Jupiter,1.13,Jupiter,0.05046,0.010403832,0.516,Transit
+TOI-559 b,761.0,11.091,Gas Giant,2021,6.01,Jupiter,1.091,Jupiter,0.0723,0.019164955,0.15,Transit
+Kepler-1366 b,1520.0,16.685,Super Earth,2016,2.63,Earth,1.43,Earth,0.0273,0.006023272,0.0,Transit
+Kepler-543 b,724.0,13.598,Neptune-like,2016,6.8,Earth,0.223,Jupiter,0.098,0.038056124,0.0,Transit
+Kepler-497 b,4214.0,14.95,Neptune-like,2016,30.4,Earth,0.539,Jupiter,0.0457,0.009856262,0.0,Transit
+Kepler-628 b,2929.0,13.138,Gas Giant,2016,0.168,Jupiter,0.749,Jupiter,0.1241,0.042436685,0.0,Transit
+HD 65216 c,115.0,7.97,Gas Giant,2013,2.03,Jupiter,1.19,Jupiter,5.75,14.7,0.17,Radial Velocity
+K2-326 b,921.0,15.982,Neptune-like,2020,5.82,Earth,0.203,Jupiter,0.0198,0.003559206,0.0,Transit
+Kepler-383 b,1533.0,15.473,Super Earth,2014,2.3,Earth,1.32,Earth,0.095,0.035318274,0.0,Transit
+HD 175167 b,232.0,8.01,Gas Giant,2009,6.80125,Jupiter,1.13,Jupiter,2.306105,3.5,0.53,Radial Velocity
+Kepler-1633 b,3637.0,13.516,Super Earth,2016,3.12,Earth,1.58,Earth,0.3875,0.5103354,0.0,Transit
+HD 24040 b,152.0,7.515,Gas Giant,2006,3.86,Jupiter,1.16,Jupiter,4.92,10.0,0.04,Radial Velocity
+Kepler-216 b,3874.0,14.054,Neptune-like,2014,6.12,Earth,0.21,Jupiter,0.079,0.021081451,0.0,Transit
+Kepler-1209 b,1649.0,12.554,Super Earth,2016,2.89,Earth,1.51,Earth,0.18,0.06954141,0.0,Transit
+Kepler-1436 b,8255.0,15.119,Super Earth,2016,2.27,Earth,1.31,Earth,0.0907,0.026557151,0.0,Transit
+GJ 9827 c,97.0,10.37,Super Earth,2017,0.84,Earth,1.241,Earth,0.03925,0.009856262,0.0,Transit
+Kepler-377 b,2687.0,14.081,Super Earth,2014,2.51,Earth,1.39,Earth,0.109,0.034223136,0.0,Transit
+Kepler-589 b,1999.0,14.775,Neptune-like,2016,5.77,Earth,0.203,Jupiter,0.1196,0.04517454,0.0,Transit
+WASP-182 b,1069.0,11.98,Gas Giant,2019,0.148,Jupiter,0.85,Jupiter,0.0451,0.009308693,0.0,Transit
+Kepler-130 b,1033.0,11.572,Super Earth,2014,1.04,Earth,1.02,Earth,0.079,0.023271732,0.15,Transit
+HD 64114 b,103.0,7.71,Neptune-like,2019,17.8,Earth,0.393,Jupiter,0.246,0.12539357,0.12,Radial Velocity
+Kepler-144 b,1256.0,12.195,Super Earth,2014,2.33,Earth,1.33,Earth,0.066,0.01615332,0.0,Transit
+LTT 1445 A b,22.0,10.59,Super Earth,2019,2.87,Earth,1.305,Earth,0.03813,0.014784395,0.11,Transit
+Kepler-870 b,4108.0,15.326,Neptune-like,2016,8.15,Earth,0.248,Jupiter,0.1539,0.058590006,0.0,Transit
+HD 231701 b,355.0,8.97,Gas Giant,2007,1.13,Jupiter,1.22,Jupiter,0.567,0.3876797,0.13,Radial Velocity
+Kepler-84 d,3340.0,14.92,Super Earth,2014,2.48,Earth,1.38,Earth,0.052,0.011498973,0.0,Transit
+Kepler-1232 b,2064.0,14.97,Super Earth,2016,4.38,Earth,1.93,Earth,0.1673,0.0733744,0.0,Transit
+Kepler-473 b,2955.0,13.548,Neptune-like,2016,15.6,Earth,0.364,Jupiter,0.1186,0.039972622,0.0,Transit
+Kepler-26 b,1094.0,15.853,Neptune-like,2011,5.12,Earth,0.248,Jupiter,0.08551,0.033675566,0.0,Transit
+Kepler-1861 b,2707.0,13.709,Neptune-like,2021,5.5,Earth,2.207,Earth,0.2408,0.10951403,0.0,Transit
+Kepler-1933 b,1070.0,12.81,Super Earth,2021,1.76,Earth,1.18,Earth,0.0561,0.013415469,0.0,Transit
+CoRoT-4 b,2370.0,13.652,Gas Giant,2008,0.72,Jupiter,1.19,Jupiter,0.09,0.025188226,0.0,Transit
+Kepler-1254 c,2032.0,15.541,Super Earth,2016,2.24,Earth,1.3,Earth,0.0422,0.009856262,0.0,Transit
+Kepler-1601 b,2102.0,13.842,Terrestrial,2016,0.477,Earth,0.82,Earth,0.0336,0.006023272,0.0,Transit
+K2-4 b,756.0,14.855,Neptune-like,2015,5.06,Earth,2.1,Earth,0.078,0.027378507,0.08,Transit
+Kepler-178 d,2336.0,14.876,Neptune-like,2014,14.8,Earth,0.352,Jupiter,0.397,0.26475015,0.0,Transit
+Kepler-157 c,2524.0,14.206,Neptune-like,2014,5.65,Earth,0.2,Jupiter,0.11,0.036960986,0.0,Transit
+Kepler-424 c,2279.0,14.429,Gas Giant,2014,6.97,Jupiter,1.13,Jupiter,0.73,0.6113621,0.0,Radial Velocity
+HD 205739 b,302.0,8.56,Gas Giant,2008,1.37,Jupiter,1.21,Jupiter,0.896,0.76605064,0.27,Radial Velocity
+GJ 1002 c,16.0,13.76,Super Earth,2022,1.36,Earth,1.1,Earth,0.0738,0.05804244,0.0,Radial Velocity
+LP 890-9 c,106.0,18.0,Super Earth,2022,25.3,Earth,1.367,Earth,0.03984,0.023271732,0.0,Transit
+TOI-1842 b,729.0,9.815,Gas Giant,2021,0.214,Jupiter,1.04,Jupiter,0.1001,0.026283368,0.0,Transit
+Kepler-201 b,2076.0,12.991,Neptune-like,2014,6.62,Earth,0.219,Jupiter,0.175,0.07036277,0.0,Transit
+Kepler-423 b,2475.0,14.462,Gas Giant,2014,0.595,Jupiter,1.192,Jupiter,0.03585,0.0073921974,0.02,Transit
+DMPP-1 b,204.0,7.98,Neptune-like,2019,24.27,Earth,0.472,Jupiter,0.1462,0.050924025,0.083,Radial Velocity
+HD 86264 b,221.0,7.41,Gas Giant,2009,12.81667,Jupiter,1.1,Jupiter,2.762119,4.1,0.82,Radial Velocity
+HIP 8541 b,506.0,7.88,Gas Giant,2016,8.24857,Jupiter,1.12,Jupiter,3.736626,5.1,0.36,Radial Velocity
+Kepler-140 c,1905.0,13.018,Super Earth,2014,3.89,Earth,1.8,Earth,0.414,0.25023958,0.0,Transit
+Kepler-1070 b,3063.0,14.133,Super Earth,2016,3.64,Earth,1.73,Earth,0.0693,0.016974675,0.0,Transit
+Kepler-114 b,847.0,13.961,Super Earth,2014,6.8,Earth,1.26,Earth,0.053,0.014236824,0.0,Transit
+K2-249 b,1702.0,12.646,Neptune-like,2018,8.2,Earth,0.249,Jupiter,0.1151,0.03394935,0.0,Transit
+Kepler-1765 b,2494.0,15.04,Neptune-like,2021,6.78,Earth,0.223,Jupiter,0.0917,0.028473647,0.0,Transit
+Kepler-1055 b,1270.0,13.194,Super Earth,2016,2.04,Earth,1.23,Earth,0.0331,0.0062970566,0.0,Transit
+Kepler-364 c,2908.0,13.754,Neptune-like,2014,5.27,Earth,2.15,Earth,0.312,0.16427104,0.0,Transit
+HD 151450 b,142.0,7.43,Neptune-like,2022,37.24604,Earth,0.607,Jupiter,0.159926,0.05995893,0.5,Radial Velocity
+Kepler-332 d,1123.0,14.243,Super Earth,2014,1.76,Earth,1.18,Earth,0.189,0.0936345,0.0,Transit
+Kepler-603 b,5022.0,14.969,Neptune-like,2016,7.51,Earth,0.236,Jupiter,0.1502,0.057768654,0.0,Transit
+Kepler-1057 b,3920.0,15.825,Neptune-like,2016,11.2,Earth,0.3,Jupiter,0.1138,0.038603697,0.0,Transit
+L 98-59 c,35.0,11.685,Super Earth,2019,2.22,Earth,1.385,Earth,0.0304,0.010130048,0.1,Transit
+Kepler-1411 b,5416.0,15.945,Neptune-like,2016,8.35,Earth,0.252,Jupiter,0.4001,0.23572895,0.0,Transit
+HATS-42 b,2611.0,13.682,Gas Giant,2018,1.88,Jupiter,1.4,Jupiter,0.03689,0.0062970566,0.229,Transit
+WASP-65 b,893.0,11.869,Gas Giant,2013,1.55,Jupiter,1.112,Jupiter,0.0334,0.0062970566,0.0,Transit
+Kepler-205 c,521.0,13.779,Super Earth,2014,3.33,Earth,1.64,Earth,0.122,0.05557837,0.0,Transit
+HD 40956 b,380.0,6.42794,Gas Giant,2017,2.7,Jupiter,1.18,Jupiter,1.4,1.6,0.24,Radial Velocity
+K2-91 b,204.0,15.622,Super Earth,2016,1.37,Earth,1.1,Earth,0.0164,0.003832991,0.09,Transit
+Kepler-93 b,313.0,9.996,Super Earth,2014,4.54426,Earth,1.569,Earth,0.053,0.012867898,0.0,Transit
+HAT-P-60 b,761.0,9.727,Gas Giant,2021,0.574,Jupiter,1.631,Jupiter,0.06277,0.013141684,0.25,Transit
+Kepler-356 c,2308.0,13.058,Super Earth,2014,3.93,Earth,1.81,Earth,0.115,0.035865847,0.0,Transit
+Kepler-90g,2767.0,13.883,Gas Giant,2013,0.8,Jupiter,0.723,Jupiter,0.71,0.5765914,0.0,Transit
+Kepler-1535 b,2928.0,14.385,Neptune-like,2016,7.04,Earth,0.227,Jupiter,0.5329,0.38028747,0.0,Transit
+Kepler-157 d,2524.0,14.206,Super Earth,2016,2.73,Earth,1.46,Earth,0.0698,0.019164955,0.0,Transit
+BD-13 2130 b,3018.0,10.038,Gas Giant,2007,9.78,Jupiter,1.11,Jupiter,1.66,2.0,0.21,Radial Velocity
+Kepler-1402 b,4872.0,14.78,Terrestrial,2016,0.363,Earth,0.76,Earth,0.0322,0.0054757018,0.0,Transit
+K2-83 c,409.0,14.522,Super Earth,2016,2.8,Earth,1.483,Earth,0.07131,0.027378507,0.06,Transit
+HD 183579 b,187.0,8.67,Neptune-like,2021,19.7,Earth,0.317,Jupiter,0.1334,0.04791239,0.28,Transit
+NGTS-16 b,2930.0,14.529,Gas Giant,2021,0.667,Jupiter,1.3,Jupiter,0.0523,0.013141684,0.0,Transit
+Kepler-1859 b,4343.0,15.178,Super Earth,2021,3.13,Earth,1.583,Earth,0.0394,0.0073921974,0.0,Transit
+Kepler-430 b,2993.0,13.908,Neptune-like,2015,10.6,Earth,0.29,Jupiter,0.2244,0.09856263,0.0,Transit
+Kepler-916 b,2710.0,15.363,Super Earth,2016,3.75,Earth,1.76,Earth,0.1885,0.08843258,0.0,Transit
+NGC 2682 Sand 364 b,2666.0,9.616,Gas Giant,2014,6.69,Jupiter,1.13,Jupiter,0.53,0.33319643,0.35,Radial Velocity
+Kepler-341 e,3415.0,14.739,Super Earth,2014,4.62,Earth,1.99,Earth,0.242,0.11635866,0.0,Transit
+OGLE-TR-10 b,4387.0,16.006,Gas Giant,2004,0.62,Jupiter,1.25,Jupiter,0.0434,0.008487337,0.82,Transit
+Kepler-653 c,1943.0,13.498,Terrestrial,2016,0.399,Earth,0.78,Earth,0.0186,0.0024640656,0.0,Transit
+TOI-540 b,46.0,14.823,Terrestrial,2020,0.674,Earth,0.903,Earth,0.01223,0.003285421,0.0,Transit
+K2-108 b,1557.0,12.339,Gas Giant,2017,0.18689,Jupiter,0.476,Jupiter,0.0581,0.012867898,0.18,Transit
+Kepler-444 b,119.0,8.87,Terrestrial,2015,0.0374,Earth,0.403,Earth,0.04178,0.009856262,0.16,Transit
+K2-292 b,373.0,9.885,Neptune-like,2019,24.5,Earth,0.235,Jupiter,0.13,0.046543464,0.04,Transit
+HD 202772 A b,527.0,8.324,Gas Giant,2019,1.017,Jupiter,1.545,Jupiter,0.05208,0.009034907,0.04,Transit
+Kepler-1258 b,2341.0,13.929,Terrestrial,2016,0.566,Earth,0.86,Earth,0.0201,0.0027378509,0.0,Transit
+Kepler-176 e,1720.0,14.767,Super Earth,2016,2.7,Earth,1.45,Earth,0.2494,0.14017797,0.0,Transit
+TRAPPIST-1 h,41.0,17.02,Terrestrial,2017,0.326,Earth,0.755,Earth,0.06189,0.05147159,0.01,Transit
+HD 200964 c,237.0,6.48605,Gas Giant,2010,1.214,Jupiter,1.22,Jupiter,1.96,2.3,0.24,Radial Velocity
+Kepler-355 b,4672.0,15.242,Super Earth,2014,2.73,Earth,1.46,Earth,0.102,0.030116359,0.0,Transit
+HD 217958 b,202.0,8.05,Gas Giant,2022,0.5916,Jupiter,1.26,Jupiter,3.748429,7.0,0.16,Radial Velocity
+Kepler-278 c,1445.0,11.811,Neptune-like,2014,12.6,Earth,0.32,Jupiter,0.294,0.13990417,0.51,Transit
+TYC 0434-04538-1 b,2001.0,10.247,Gas Giant,2021,6.1,Jupiter,1.14,Jupiter,0.66,0.5289528,0.08,Radial Velocity
+V0391 Pegasi b,3901.0,14.769,Gas Giant,2007,3.2,Jupiter,1.17,Jupiter,1.7,3.2,0.0,Pulsation Timing Variations
+Kepler-1853 b,1834.0,15.229,Super Earth,2021,2.92,Earth,1.519,Earth,0.2395,0.13388091,0.0,Transit
+WASP-166 b,372.0,9.351,Neptune-like,2019,32.10083,Earth,0.63,Jupiter,0.0641,0.014784395,0.0,Transit
+Kepler-602 b,3782.0,14.72,Super Earth,2016,5.02,Earth,2.09,Earth,0.1224,0.041889116,0.0,Transit
+HD 82943 c,90.0,6.54993,Gas Giant,2003,1.959,Jupiter,1.2,Jupiter,0.74345,0.602601,0.37,Radial Velocity
+Kepler-251 d,3016.0,15.541,Neptune-like,2014,8.1,Earth,0.247,Jupiter,0.182,0.08240931,0.0,Transit
+HD 153950 b,158.0,7.39,Gas Giant,2008,2.95,Jupiter,1.17,Jupiter,1.28,1.3672826,0.34,Radial Velocity
+Kepler-795 b,1605.0,13.423,Super Earth,2016,3.46,Earth,1.68,Earth,0.1817,0.08104038,0.0,Transit
+HD 191939 b,175.0,8.97,Neptune-like,2020,10.0,Earth,0.304,Jupiter,0.0804,0.02436687,0.03,Transit
+Kepler-1123 b,2298.0,14.933,Super Earth,2016,3.43,Earth,1.67,Earth,0.0497,0.011772759,0.0,Transit
+Kepler-1042 b,2150.0,16.004,Neptune-like,2016,5.43,Earth,2.19,Earth,0.0756,0.027652293,0.0,Transit
+WASP-68 b,739.0,10.674,Gas Giant,2014,1.08,Jupiter,1.32,Jupiter,0.06206,0.013963039,0.0,Transit
+HD 219415 b,539.0,8.909,Gas Giant,2012,1.0,Jupiter,1.23,Jupiter,3.2,5.7,0.4,Radial Velocity
+K2-243 c,871.0,10.971,Super Earth,2018,4.7,Earth,2.01,Earth,0.1817,0.068172485,0.0,Transit
+CoRoT-21 b,4563.0,16.058,Gas Giant,2012,2.26,Jupiter,1.3,Jupiter,0.0417,0.0073921974,0.0,Transit
+HD 95127 b,2207.0,8.15,Gas Giant,2015,10.63,Jupiter,1.11,Jupiter,1.28,1.3196441,0.11,Radial Velocity
+Kepler-1166 b,2071.0,14.65,Super Earth,2016,3.5,Earth,1.69,Earth,0.1975,0.09089665,0.0,Transit
+GJ 1061 b,12.0,12.7,Super Earth,2020,1.37,Earth,1.1,Earth,0.021,0.008761123,0.31,Radial Velocity
+Kepler-366 c,6055.0,14.952,Super Earth,2014,3.86,Earth,1.79,Earth,0.11,0.034223136,0.0,Transit
+Kepler-1496 b,4266.0,14.832,Neptune-like,2016,5.56,Earth,2.22,Earth,0.3211,0.17713894,0.0,Transit
+HD 17156 b,255.0,8.17,Gas Giant,2007,3.51,Jupiter,1.1,Jupiter,0.16278,0.05804244,0.68,Radial Velocity
+Kepler-27 b,3407.0,15.822,Gas Giant,2011,9.11,Jupiter,0.357,Jupiter,0.118,0.041889116,0.0,Transit
+XO-7 b,764.0,10.521,Gas Giant,2019,0.709,Jupiter,1.373,Jupiter,0.04421,0.007939767,0.04,Transit
+WASP-29 b,286.0,11.331,Gas Giant,2010,0.23,Jupiter,0.77,Jupiter,0.0457,0.010677618,0.03,Transit
+L 98-59 b,35.0,11.685,Terrestrial,2019,0.4,Earth,0.85,Earth,0.02191,0.0062970566,0.1,Transit
+OGLE-TR-132 b,6565.0,16.536,Gas Giant,2004,1.18,Jupiter,1.2,Jupiter,0.03035,0.0046543465,0.6,Transit
+TOI-1333 b,654.0,9.438,Gas Giant,2021,2.37,Jupiter,1.396,Jupiter,0.0626,0.012867898,0.07,Transit
+Kepler-1150 b,1169.0,14.748,Super Earth,2016,1.04,Earth,1.02,Earth,0.0382,0.007665982,0.0,Transit
+Kepler-328 b,7219.0,15.794,Super Earth,2013,28.5,Earth,0.205,Jupiter,0.2199,0.095551,0.0,Transit
+TOI-1062 c,268.0,10.249,Neptune-like,2021,9.78,Earth,0.276,Jupiter,0.08,0.021902807,0.14,Radial Velocity
+Kepler-1965 b,1702.0,13.839,Super Earth,2021,2.4,Earth,1.354,Earth,0.2301,0.11471595,0.0,Transit
+HD 147018 c,132.0,8.3,Gas Giant,2009,6.56,Jupiter,1.13,Jupiter,1.922,2.8,0.13,Radial Velocity
+Kepler-1378 b,1652.0,16.5497,Neptune-like,2016,5.48,Earth,2.2,Earth,0.0885,0.03285421,0.0,Transit
+Kepler-1063 b,1120.0,13.029,Super Earth,2016,2.83,Earth,1.49,Earth,0.1176,0.038603697,0.0,Transit
+TOI-712 b,191.0,10.838,Super Earth,2022,4.85,Earth,2.049,Earth,0.07928,0.026009582,0.54,Transit
+Kepler-1573 b,4747.0,15.304,Super Earth,2016,1.87,Earth,1.2,Earth,0.0364,0.007118412,0.0,Transit
+Kepler-267 b,864.0,16.69,Super Earth,2014,37.9,Earth,1.98,Earth,0.037,0.009308693,0.0,Transit
+HD 5278 b,188.0,7.94,Neptune-like,2021,7.8,Earth,0.219,Jupiter,0.1202,0.039151266,0.08,Transit
+Kepler-1051 b,2705.0,13.212,Neptune-like,2016,11.5,Earth,0.303,Jupiter,0.1891,0.07118412,0.0,Transit
+Iota Draconis c,102.0,3.29668,Gas Giant,2022,15.6,Jupiter,1.09,Jupiter,19.4,68.5,0.46,Radial Velocity
+Kepler-1457 b,2903.0,14.066,Super Earth,2016,4.62,Earth,1.99,Earth,0.2668,0.13990417,0.0,Transit
+Kepler-1490 b,2815.0,15.616,Neptune-like,2016,9.48,Earth,0.271,Jupiter,0.3729,0.25297743,0.0,Transit
+HD 142 A d,85.0,5.7,Gas Giant,2022,0.25683,Jupiter,0.964,Jupiter,0.474065,0.29705682,0.13,Radial Velocity
+Kepler-106 e,1449.0,12.923,Super Earth,2014,11.17,Earth,0.228,Jupiter,0.2395,0.11991786,0.0,Transit
+HATS-15 b,3717.0,14.909,Gas Giant,2016,2.17,Jupiter,1.105,Jupiter,0.02712,0.0046543465,0.126,Transit
+Kepler-1112 b,5452.0,14.74,Neptune-like,2016,9.38,Earth,0.269,Jupiter,0.1239,0.03942505,0.0,Transit
+Kepler-1863 b,2823.0,13.64,Neptune-like,2021,5.74,Earth,0.202,Jupiter,0.2555,0.123203285,0.0,Transit
+WASP-47 d,864.0,11.936,Neptune-like,2015,14.2,Earth,0.318,Jupiter,0.085,0.024640657,0.01,Transit
+Kepler-172 d,2703.0,14.703,Neptune-like,2014,5.69,Earth,0.201,Jupiter,0.118,0.039972622,0.0,Transit
+Kepler-172 e,2703.0,14.703,Neptune-like,2014,8.05,Earth,0.246,Jupiter,0.211,0.09609856,0.0,Transit
+Kepler-1341 b,1556.0,15.356,Neptune-like,2016,9.22,Earth,0.267,Jupiter,0.4498,0.36413416,0.0,Transit
+Kepler-585 b,1909.0,14.188,Neptune-like,2016,8.4,Earth,0.252,Jupiter,0.0375,0.007665982,0.0,Transit
+Kepler-1889 b,4551.0,15.715,Neptune-like,2021,8.98,Earth,0.263,Jupiter,0.2082,0.10212183,0.0,Transit
+Kepler-584 b,6031.0,14.973,Neptune-like,2016,16.5,Earth,0.376,Jupiter,0.2281,0.09637235,0.0,Transit
+Kepler-1936 b,2842.0,13.393,Neptune-like,2021,10.2,Earth,0.282,Jupiter,0.5548,0.34661192,0.0,Transit
+Kepler-374 d,4128.0,14.701,Super Earth,2014,2.27,Earth,1.31,Earth,0.056,0.0136892535,0.0,Transit
+HD 159868 c,182.0,7.24,Gas Giant,2012,0.768,Jupiter,1.25,Jupiter,1.032,0.9609856,0.18,Radial Velocity
+Kepler-303 b,684.0,14.917,Terrestrial,2014,0.64,Earth,0.89,Earth,0.024,0.005201916,0.0,Transit
+Kepler-90e,2767.0,13.883,Neptune-like,2013,7.56,Earth,0.237,Jupiter,0.42,0.2516085,0.0,Transit
+Kepler-894 b,3793.0,15.686,Neptune-like,2016,8.15,Earth,0.248,Jupiter,0.0916,0.026830938,0.0,Transit
+Kepler-1361 b,1269.0,14.096,Terrestrial,2016,0.566,Earth,0.86,Earth,0.0431,0.009856262,0.0,Transit
+HD 185269 b,170.0,6.67973,Gas Giant,2006,1.01,Jupiter,1.23,Jupiter,0.077,0.018617386,0.23,Radial Velocity
+Kepler-244 c,3381.0,15.747,Super Earth,2014,4.86,Earth,2.05,Earth,0.087,0.026830938,0.0,Transit
+HD 12661 b,123.0,7.43,Gas Giant,2000,2.43,Jupiter,1.18,Jupiter,0.84,0.71923345,0.38,Radial Velocity
+TOI-178 b,205.0,11.955,Super Earth,2021,1.5,Earth,1.152,Earth,0.02607,0.005201916,0.0,Transit
+Kepler-1304 b,7098.0,15.408,Neptune-like,2016,5.86,Earth,0.204,Jupiter,0.1202,0.044079397,0.0,Transit
+Kepler-264 c,3073.0,13.15,Neptune-like,2014,8.4,Earth,0.252,Jupiter,0.566,0.3835729,0.0,Transit
+HD 133131 A c,168.0,7.66,Gas Giant,2016,0.42,Jupiter,1.28,Jupiter,4.49,9.8,0.49,Radial Velocity
+HIP 12961 b,76.0,10.25,Gas Giant,2010,0.36,Jupiter,1.18,Jupiter,0.25,0.15715264,0.17,Radial Velocity
+HD 191939 c,175.0,8.97,Neptune-like,2020,8.0,Earth,0.285,Jupiter,0.1752,0.07830253,0.03,Transit
+Epsilon Eridani b,10.0,3.71548,Gas Giant,2000,0.66,Jupiter,1.25,Jupiter,3.53,7.3,0.07,Radial Velocity
+TOI-2158 b,647.0,10.887,Gas Giant,2022,0.82,Jupiter,0.96,Jupiter,0.075,0.023545519,0.07,Transit
+HD 23472 f,127.0,9.73,Super Earth,2022,0.77,Earth,1.137,Earth,0.0906,0.03340178,0.07,Transit
+HIP 79098 AB b,476.0,5.86,Gas Giant,2019,20.5,Jupiter,1.08,Jupiter,345.0,3311.0,0.0,Direct Imaging
+Kepler-646 b,1474.0,14.026,Super Earth,2016,4.62,Earth,1.99,Earth,0.1149,0.043531828,0.0,Transit
+HATS-28 b,1746.0,13.981,Gas Giant,2016,0.672,Jupiter,1.194,Jupiter,0.04131,0.008761123,0.202,Transit
+HD 147379 b,35.0,8.61,Neptune-like,2017,28.55,Earth,0.519,Jupiter,0.323,0.23764546,0.07,Radial Velocity
+TIC 237913194 b,998.0,12.144,Gas Giant,2020,1.942,Jupiter,1.117,Jupiter,0.1207,0.04161533,0.58,Transit
+BD+48 738 b,2843.0,9.139,Gas Giant,2011,0.91,Jupiter,1.24,Jupiter,1.0,1.0748802,0.2,Radial Velocity
+HD 168009 b,76.0,6.295,Neptune-like,2021,9.53485,Earth,0.272,Jupiter,0.1192,0.041341547,0.12,Radial Velocity
+K2-188 c,1458.0,12.657,Neptune-like,2018,8.4,Earth,0.252,Jupiter,0.0785,0.021355236,0.0,Transit
+TYC 2187-512-1 b,50.0,10.58,Gas Giant,2022,0.33,Jupiter,1.12,Jupiter,1.22,1.9,0.05,Radial Velocity
+Kepler-1814 b,2369.0,15.814,Neptune-like,2021,6.21,Earth,0.211,Jupiter,0.0371,0.007939767,0.0,Transit
+Kepler-69 b,2383.0,13.866,Neptune-like,2013,5.65,Earth,0.2,Jupiter,0.094,0.037508555,0.16,Transit
+Kepler-211 b,1009.0,13.448,Super Earth,2014,2.13,Earth,1.26,Earth,0.048,0.011225188,0.0,Transit
+TOI-500 b,155.0,10.54,Super Earth,2022,1.42,Earth,1.166,Earth,0.01189,0.0013689254,0.06,Transit
+Kepler-1006 b,3529.0,14.467,Super Earth,2016,2.99,Earth,1.54,Earth,0.1464,0.054209445,0.0,Transit
+Kepler-1169 b,1705.0,12.707,Terrestrial,2016,0.779,Earth,0.94,Earth,0.0709,0.01670089,0.0,Transit
+KELT-6 b,785.0,10.371,Gas Giant,2014,0.52,Jupiter,1.3,Jupiter,0.07939,0.021355236,0.22,Transit
+Kepler-265 b,4176.0,15.47,Super Earth,2014,4.12,Earth,1.86,Earth,0.069,0.018617386,0.0,Transit
+K2-150 b,334.0,15.784,Super Earth,2018,4.66,Earth,2.0,Earth,0.0727,0.02902122,0.0,Transit
+Kepler-330 c,2341.0,15.569,Super Earth,2014,4.46,Earth,1.95,Earth,0.116,0.043805614,0.0,Transit
+Kepler-1488 c,2955.0,13.146,Super Earth,2021,3.37,Earth,1.652,Earth,0.0658,0.016974675,0.0,Transit
+Kepler-1508 b,4111.0,14.561,Super Earth,2016,2.33,Earth,1.33,Earth,0.1629,0.056673512,0.0,Transit
+HD 5891 b,925.0,8.09,Gas Giant,2011,7.63,Jupiter,1.13,Jupiter,0.64,0.48487338,0.07,Radial Velocity
+Kepler-240 c,2436.0,15.953,Super Earth,2014,0.322,Jupiter,2.2,Earth,0.074,0.021902807,0.0,Transit
+Kepler-62 c,981.0,13.965,Terrestrial,2013,4.0,Earth,0.54,Earth,0.0929,0.03394935,0.0,Transit
+Kepler-214 b,3942.0,14.057,Neptune-like,2014,7.32,Earth,0.233,Jupiter,0.13,0.04298426,0.0,Transit
+Kepler-231 b,1033.0,15.813,Super Earth,2014,35.4,Earth,1.73,Earth,0.074,0.027652293,0.0,Transit
+Kepler-1829 b,2218.0,15.218,Neptune-like,2021,6.71,Earth,0.221,Jupiter,0.0559,0.014236824,0.0,Transit
+Kepler-1143 c,1811.0,15.493,Neptune-like,2016,12.6,Earth,0.321,Jupiter,0.6477,0.5765914,0.0,Transit
+WASP-151 b,1478.0,12.821,Gas Giant,2017,0.316,Jupiter,1.187,Jupiter,0.055,0.0123203285,0.0,Transit
+Kepler-52 d,1049.0,15.513,Super Earth,2014,4.46,Earth,1.95,Earth,0.182,0.099657774,0.0,Transit
+Kepler-683 b,3337.0,15.072,Super Earth,2016,4.54,Earth,1.97,Earth,0.0355,0.0068446267,0.0,Transit
+WASP-60 b,1406.0,11.67,Gas Giant,2012,0.55,Jupiter,0.88,Jupiter,0.05548,0.011772759,0.0,Transit
+HD 127506 b,73.0,8.7,Neptune-like,2022,26.61699,Earth,0.498,Jupiter,0.287149,0.18015058,0.24,Radial Velocity
+HD 27894 b,143.0,9.36,Gas Giant,2005,0.61939,Jupiter,1.26,Jupiter,0.125367,0.049281314,0.05,Radial Velocity
+Kepler-1639 b,3364.0,14.593,Neptune-like,2016,7.18,Earth,0.23,Jupiter,0.0932,0.027104722,0.0,Transit
+Kepler-357 c,2246.0,15.735,Neptune-like,2014,7.61,Earth,0.238,Jupiter,0.12,0.046269678,0.0,Transit
+Kepler-1362 b,2385.0,16.05,Neptune-like,2016,7.27,Earth,0.232,Jupiter,0.4626,0.37289527,0.0,Transit
+TOI-237 b,124.0,16.37,Super Earth,2020,2.67,Earth,1.44,Earth,0.0341,0.014784395,0.0,Transit
+GQ Lupi b,493.0,11.593,Gas Giant,2004,20.0,Jupiter,3.0,Jupiter,100.0,1195.9,0.0,Direct Imaging
+Kepler-634 b,2897.0,13.626,Super Earth,2016,4.23,Earth,1.89,Earth,0.0578,0.014236824,0.0,Transit
+Kepler-507 b,1278.0,12.197,Super Earth,2016,2.24,Earth,1.3,Earth,0.0473,0.009856262,0.0,Transit
+WASP-42 b,578.0,12.169,Gas Giant,2012,0.527,Jupiter,1.122,Jupiter,0.0561,0.0136892535,0.06,Transit
+Kepler-1799 b,7355.0,15.99,Neptune-like,2021,15.9,Earth,0.368,Jupiter,0.1028,0.032580424,0.0,Transit
+WASP-104 b,607.0,11.779,Gas Giant,2014,1.272,Jupiter,1.137,Jupiter,0.02918,0.004928131,0.0,Transit
+GJ 896 A b,20.0,10.05,Gas Giant,2022,2.26,Jupiter,1.19,Jupiter,0.63965,0.77864474,0.35,Astrometry
+Kepler-24 e,3774.0,15.04,Neptune-like,2014,8.15,Earth,0.248,Jupiter,0.138,0.052019164,0.0,Transit
+Kepler-351 d,3536.0,16.229,Neptune-like,2016,7.85,Earth,0.243,Jupiter,0.5177,0.39014372,0.0,Transit
+Kepler-1594 b,3187.0,14.951,Super Earth,2016,1.2,Earth,1.06,Earth,0.0396,0.0073921974,0.0,Transit
+HAT-P-22 b,267.0,9.763,Gas Giant,2010,2.47,Jupiter,1.15,Jupiter,0.0414,0.008761123,0.02,Transit
+Kepler-1244 b,3509.0,12.444,Super Earth,2016,2.39,Earth,1.35,Earth,0.0502,0.010130048,0.0,Transit
+TOI-519 b,377.0,17.35,Gas Giant,2021,14.0,Jupiter,1.07,Jupiter,0.012,0.003559206,0.0,Transit
+HD 75289 b,95.0,6.35,Gas Giant,1999,0.49,Jupiter,1.27,Jupiter,0.05,0.009582478,0.03,Radial Velocity
+K2-35 b,824.0,14.166,Super Earth,2016,2.3,Earth,1.32,Earth,0.031,0.006570842,0.13,Transit
+Kepler-501 c,3671.0,14.886,Super Earth,2021,3.47,Earth,1.681,Earth,0.0467,0.009856262,0.0,Transit
+Kepler-59 b,3794.0,14.467,Super Earth,2012,1.37,Earth,1.1,Earth,0.104,0.032580424,0.0,Transit
+HD 153557 b,59.0,7.83,Neptune-like,2022,20.05856,Earth,0.422,Jupiter,0.068049,0.019986311,0.07,Radial Velocity
+Kepler-1920 b,2890.0,14.392,Neptune-like,2021,9.03,Earth,0.264,Jupiter,0.2043,0.08295688,0.0,Transit
+TOI-1338 b,1302.0,11.722,Neptune-like,2020,33.0,Earth,0.611,Jupiter,0.4607,0.2606434,0.09,Transit
+Kepler-1329 b,1918.0,15.958,Neptune-like,2016,5.35,Earth,2.17,Earth,0.0747,0.025462013,0.0,Transit
+Kepler-1221 b,2980.0,15.909,Super Earth,2016,4.19,Earth,1.88,Earth,0.0906,0.03285421,0.0,Transit
+TOI-2076 c,137.0,9.139,Neptune-like,2021,12.0,Earth,0.312,Jupiter,0.1093,0.057494868,0.0,Transit
+Kepler-752 b,4020.0,15.864,Neptune-like,2016,8.3,Earth,0.251,Jupiter,0.1353,0.05147159,0.0,Transit
+TOI-1268 b,357.0,10.92,Gas Giant,2022,0.30331,Jupiter,0.812,Jupiter,0.0711,0.022450376,0.11,Transit
+Kepler-661 b,1744.0,16.016,Neptune-like,2016,9.64,Earth,0.274,Jupiter,0.0585,0.016427105,0.0,Transit
+Kepler-1615 b,4547.0,14.603,Super Earth,2016,4.9,Earth,2.06,Earth,0.2788,0.12950034,0.0,Transit
+Kepler-519 b,804.0,12.77,Neptune-like,2016,5.06,Earth,2.1,Earth,0.1594,0.06652977,0.0,Transit
+Kepler-1928 b,1065.0,12.679,Super Earth,2021,4.63,Earth,1.992,Earth,0.194,0.053661875,0.43,Transit
+Kepler-1170 b,3427.0,16.204,Neptune-like,2016,6.39,Earth,0.215,Jupiter,0.088,0.027378507,0.0,Transit
+Kepler-539 c,1002.0,12.444,Gas Giant,2016,2.4,Jupiter,1.18,Jupiter,2.42,2.7,0.5,Transit Timing Variations
+HD 205158 b,283.0,7.84,Gas Giant,2022,0.38835,Jupiter,1.23,Jupiter,0.177326,0.06926762,0.15,Radial Velocity
+HD 63454 b,123.0,9.37,Gas Giant,2005,0.25,Jupiter,1.098,Jupiter,0.04,0.007665982,0.0,Radial Velocity
+Kepler-219 b,2567.0,13.823,Neptune-like,2014,9.01,Earth,0.263,Jupiter,0.057,0.012594113,0.0,Transit
+Kepler-220 c,558.0,13.049,Super Earth,2014,3.09,Earth,1.57,Earth,0.076,0.024640657,0.0,Transit
+HD 191939 f,175.0,8.97,Gas Giant,2022,2.07659,Jupiter,1.19,Jupiter,3.2,6.0,0.0,Radial Velocity
+WASP-181 b,1427.0,12.924,Gas Giant,2019,0.299,Jupiter,1.184,Jupiter,0.05427,0.0123203285,0.0,Transit
+HATS-54 b,2442.0,13.937,Gas Giant,2019,0.753,Jupiter,1.015,Jupiter,0.037,0.0068446267,0.0,Transit
+Kepler-1370 c,3275.0,13.718,Super Earth,2016,2.15,Earth,1.27,Earth,0.0767,0.020260096,0.0,Transit
+Kepler-1260 b,5658.0,14.953,Super Earth,2016,3.78,Earth,1.77,Earth,0.1444,0.05229295,0.0,Transit
+HD 132563 b,343.0,8.928001,Gas Giant,2011,1.49,Jupiter,1.21,Jupiter,2.62,4.2,0.22,Radial Velocity
+Kepler-1064 b,1220.0,13.958,Super Earth,2016,3.02,Earth,1.55,Earth,0.1183,0.04517454,0.0,Transit
+K2-3 b,144.0,12.168,Super Earth,2015,6.48,Earth,1.98,Earth,0.074,0.027652293,0.0,Transit
+HIP 48714 b,34.0,8.99,Neptune-like,2020,22.9,Earth,0.456,Jupiter,0.112,0.04873374,0.5,Radial Velocity
+HD 164922 b,72.0,7.01227,Gas Giant,2005,0.36497,Jupiter,1.19,Jupiter,2.16,3.3,0.08,Radial Velocity
+Kepler-551 b,1015.0,15.278,Neptune-like,2016,7.9,Earth,0.244,Jupiter,0.0893,0.03394935,0.0,Transit
+Kepler-804 b,2119.0,13.864,Super Earth,2016,4.42,Earth,1.94,Earth,0.1137,0.03942505,0.0,Transit
+HD 37605 b,153.0,8.67,Gas Giant,2004,2.69,Jupiter,1.18,Jupiter,0.277,0.15058179,0.67,Radial Velocity
+K2-276 b,1592.0,14.654,Neptune-like,2018,13.7,Earth,0.336,Jupiter,0.1291,0.051197812,0.0,Transit
+Kepler-31 b,5430.0,15.496,Neptune-like,2011,25.9,Earth,0.491,Jupiter,0.16,0.05722108,0.0,Transit
+17 Scorpii b,408.0,5.22606,Gas Giant,2020,4.32,Jupiter,1.15,Jupiter,1.45,1.6,0.06,Radial Velocity
+Kepler-1438 b,3765.0,14.983,Terrestrial,2016,0.779,Earth,0.94,Earth,0.0346,0.0062970566,0.0,Transit
+Kepler-463 b,1288.0,12.999,Neptune-like,2016,9.53,Earth,0.272,Jupiter,0.078,0.024640657,0.0,Transit
+Kepler-1921 b,3030.0,13.103,Neptune-like,2021,8.72,Earth,0.258,Jupiter,0.1557,0.054757014,0.0,Transit
+Kepler-966 b,3353.0,14.731,Neptune-like,2016,16.0,Earth,0.368,Jupiter,0.3907,0.2729637,0.0,Transit
+Kepler-25 b,793.0,10.769,Neptune-like,2011,8.7,Earth,0.245,Jupiter,0.0685,0.016974675,0.0,Transit
+K2-107 b,2235.0,13.012,Gas Giant,2017,0.84,Jupiter,1.426,Jupiter,0.0475,0.009034907,0.0,Transit
+TOI-1246 b,553.0,11.632,Neptune-like,2022,8.1,Earth,0.269,Jupiter,0.049,0.011772759,0.0,Transit
+Kepler-347 c,4237.0,14.567,Super Earth,2014,3.71,Earth,1.75,Earth,0.183,0.07474332,0.0,Transit
+K2-289 b,895.0,14.81,Gas Giant,2019,0.192,Jupiter,0.812,Jupiter,0.107,0.03613963,0.0,Transit
+Kepler-372 b,4873.0,14.928,Super Earth,2014,2.42,Earth,1.36,Earth,0.075,0.018617386,0.0,Transit
+Kepler-364 b,2908.0,13.754,Super Earth,2014,3.02,Earth,1.55,Earth,0.178,0.07036277,0.0,Transit
+Kepler-1609 b,5957.0,15.159,Neptune-like,2016,5.56,Earth,2.22,Earth,0.4679,0.31293637,0.0,Transit
+Kepler-220 b,558.0,13.049,Terrestrial,2014,0.457,Earth,0.81,Earth,0.046,0.011498973,0.0,Transit
+Qatar-7 b,2303.0,13.134,Gas Giant,2019,1.88,Jupiter,1.7,Jupiter,0.0352,0.0054757018,0.0,Transit
+Kepler-920 c,3267.0,15.492,Neptune-like,2016,13.8,Earth,0.339,Jupiter,0.4029,0.27597538,0.0,Transit
+Kepler-502 b,5190.0,15.136,Neptune-like,2016,20.4,Earth,0.426,Jupiter,0.0535,0.011772759,0.0,Transit
+Kepler-186 e,579.0,15.138,Super Earth,2014,2.15,Earth,1.27,Earth,0.11,0.061327856,0.0,Transit
+Kepler-208 e,2529.0,13.561,Super Earth,2014,2.79,Earth,1.48,Earth,0.132,0.044626966,0.0,Transit
+Kepler-299 b,3432.0,15.232,Super Earth,2014,2.3,Earth,1.32,Earth,0.04,0.007939767,0.0,Transit
+HD 28109 c,455.0,9.42,Neptune-like,2022,7.943,Earth,0.377,Jupiter,0.308,0.15331964,0.1203,Transit
+Kepler-369 b,698.0,16.429,Super Earth,2014,1.51,Earth,1.13,Earth,0.03,0.0073921974,0.0,Transit
+Kepler-498 b,3063.0,14.349,Neptune-like,2016,9.43,Earth,0.27,Jupiter,0.0897,0.026283368,0.0,Transit
+Kepler-1029 b,1196.0,14.434,Super Earth,2016,2.13,Earth,1.26,Earth,0.047,0.012046544,0.0,Transit
+HD 332231 b,263.0,8.558,Gas Giant,2020,0.244,Jupiter,0.867,Jupiter,0.1436,0.051197812,0.03,Transit
+Kepler-116 c,3116.0,13.744,Neptune-like,2014,5.9,Earth,0.205,Jupiter,0.116,0.035865847,0.0,Transit
+Kepler-775 b,1300.0,13.564,Super Earth,2016,1.81,Earth,1.19,Earth,0.0187,0.0027378509,0.0,Transit
+Kepler-1453 b,3901.0,15.695,Neptune-like,2016,7.61,Earth,0.238,Jupiter,0.262,0.12922657,0.0,Transit
+Kepler-1217 b,4396.0,15.343,Super Earth,2016,4.62,Earth,1.99,Earth,0.0326,0.0054757018,0.0,Transit
+WASP-133 b,1824.0,12.891,Gas Giant,2016,1.16,Jupiter,1.21,Jupiter,0.0345,0.006023272,0.17,Transit
+KOI-94 d,1556.0,12.314,Gas Giant,2013,0.334,Jupiter,1.005,Jupiter,0.1684,0.06105407,0.02,Transit
+Kepler-1310 b,1857.0,14.346,Super Earth,2016,2.67,Earth,1.44,Earth,0.0148,0.0019164955,0.0,Transit
+Kepler-171 d,2818.0,15.101,Super Earth,2014,4.23,Earth,1.89,Earth,0.223,0.10841889,0.0,Transit
+WASP-47 b,864.0,11.936,Gas Giant,2012,1.14401,Jupiter,1.128,Jupiter,0.052,0.011498973,0.0,Transit
+Kepler-638 b,3233.0,13.658,Super Earth,2016,4.01,Earth,1.83,Earth,0.0632,0.01670089,0.0,Transit
+Kepler-689 b,3692.0,15.938,Neptune-like,2016,8.7,Earth,0.258,Jupiter,0.1449,0.061327856,0.0,Transit
+Kepler-438 b,639.0,15.104,Super Earth,2015,1.46,Earth,1.12,Earth,0.166,0.09637235,0.03,Transit
+CoRoT-22 b,2046.0,13.82,Neptune-like,2014,12.2,Earth,0.435,Jupiter,0.092,0.026830938,0.08,Transit
+Kepler-53 b,4456.0,15.367,Gas Giant,2012,0.34925,Jupiter,0.258,Jupiter,0.139,0.050924025,0.0,Transit
+K2-83 b,409.0,14.522,Super Earth,2016,2.08,Earth,1.244,Earth,0.03014,0.0073921974,0.07,Transit
+Kepler-499 b,1816.0,14.63,Neptune-like,2016,5.35,Earth,2.17,Earth,0.0598,0.015331964,0.0,Transit
+Kepler-229 c,2695.0,16.22,Neptune-like,2014,21.5,Earth,0.439,Jupiter,0.117,0.044079397,0.0,Transit
+HD 23127 b,306.0,8.58,Gas Giant,2006,1.527,Jupiter,1.21,Jupiter,2.37,3.3,0.41,Radial Velocity
+K2-274 b,745.0,13.181,Super Earth,2018,4.98,Earth,2.08,Earth,0.0964,0.038603697,0.0,Transit
+K2-34 b,1137.0,11.447,Gas Giant,2016,1.698,Jupiter,1.227,Jupiter,0.0442,0.008213553,0.0,Transit
+HD 39091 b,60.0,5.65,Gas Giant,2001,12.23926,Jupiter,1.1,Jupiter,3.309065,5.7,0.64,Radial Velocity
+Kepler-1843 b,2559.0,13.086,Neptune-like,2021,7.8,Earth,0.242,Jupiter,0.171,0.069815196,0.0,Transit
+Kepler-142 c,1790.0,13.277,Neptune-like,2014,8.55,Earth,0.255,Jupiter,0.057,0.013141684,0.0,Transit
+HD 28109 d,455.0,9.42,Neptune-like,2022,5.681,Earth,0.29,Jupiter,0.411,0.23080082,0.0864,Transit
+Kepler-568 b,426.0,15.216,Neptune-like,2016,5.73,Earth,0.202,Jupiter,0.0794,0.030116359,0.0,Transit
+Kepler-245 b,2810.0,15.546,Neptune-like,2014,7.13,Earth,0.229,Jupiter,0.071,0.02053388,0.0,Transit
+Kepler-256 c,3348.0,15.178,Neptune-like,2014,5.27,Earth,2.15,Earth,0.045,0.009308693,0.0,Transit
+K2-247 c,842.0,14.857,Neptune-like,2018,5.43,Earth,2.19,Earth,0.0615,0.01779603,0.0,Transit
+Kepler-1176 b,2821.0,15.27,Neptune-like,2016,6.57,Earth,0.219,Jupiter,0.1589,0.066255994,0.0,Transit
+Kepler-175 b,4281.0,15.225,Neptune-like,2014,7.08,Earth,0.228,Jupiter,0.105,0.032580424,0.0,Transit
+Kepler-1617 b,2930.0,13.811,Super Earth,2016,1.87,Earth,1.2,Earth,0.181,0.075290896,0.0,Transit
+HD 1397 b,260.0,7.79,Gas Giant,2018,0.415,Jupiter,1.026,Jupiter,0.1097,0.031485286,0.25,Transit
+GJ 3942 b,55.0,10.166,Neptune-like,2017,7.14,Earth,0.229,Jupiter,0.0608,0.01889117,0.12,Radial Velocity
+Kepler-218 d,2141.0,14.035,Neptune-like,2016,7.56,Earth,0.237,Jupiter,0.4865,0.34086242,0.0,Transit
+HD 106315 b,357.0,8.951,Super Earth,2017,12.6,Earth,0.218,Jupiter,0.0907,0.026283368,0.09,Transit
+HD 114783 c,69.0,7.56,Gas Giant,2018,0.611,Jupiter,1.26,Jupiter,4.97,11.8,0.0,Radial Velocity
+Kepler-1678 b,2764.0,15.02,Neptune-like,2020,10.9,Earth,0.295,Jupiter,0.5302,0.4052019,0.0,Transit
+Kepler-208 b,2529.0,13.561,Super Earth,2014,3.29,Earth,1.63,Earth,0.054,0.011498973,0.0,Transit
+Kepler-222 d,2475.0,15.407,Neptune-like,2014,13.2,Earth,0.329,Jupiter,0.18,0.07693361,0.0,Transit
+HAT-P-69 b,1113.0,9.774,Gas Giant,2019,3.58,Jupiter,1.676,Jupiter,0.06555,0.013141684,0.0,Transit
+Kepler-1300 b,2535.0,12.861,Super Earth,2016,2.45,Earth,1.37,Earth,0.1655,0.06078029,0.0,Transit
+Kepler-500 b,2634.0,14.324,Neptune-like,2016,7.18,Earth,0.23,Jupiter,0.0806,0.023271732,0.0,Transit
+K2-281 b,1494.0,15.048,Gas Giant,2018,0.16,Jupiter,0.73,Jupiter,0.0773,0.023819301,0.0,Transit
+Kepler-1838 b,1472.0,11.443,Super Earth,2021,3.4,Earth,1.66,Earth,0.1096,0.033127997,0.0,Transit
+HD 20781 e,117.0,8.48,Neptune-like,2019,14.03,Earth,0.342,Jupiter,0.3374,0.23408625,0.06,Radial Velocity
+HD 114386 b,91.0,8.73,Gas Giant,2003,1.14,Jupiter,1.22,Jupiter,1.73,2.6,0.23,Radial Velocity
+HD 73267 b,164.0,8.9,Gas Giant,2008,4.17014,Jupiter,1.16,Jupiter,2.227469,3.4,0.26,Radial Velocity
+Kepler-1424 b,2158.0,13.756,Super Earth,2016,1.65,Earth,1.16,Earth,0.1861,0.08104038,0.0,Transit
+Kepler-1782 b,997.0,13.875,Neptune-like,2021,5.6,Earth,2.229,Earth,0.0582,0.015879534,0.0,Transit
+Kepler-1671 b,1165.0,13.439,Super Earth,2020,2.32,Earth,1.326,Earth,0.0491,0.011498973,0.0,Transit
+GJ 3323 b,18.0,12.57,Super Earth,2017,2.02,Earth,1.23,Earth,0.03282,0.014784395,0.23,Radial Velocity
+NGTS-18 b,3576.0,14.588,Gas Giant,2021,0.409,Jupiter,1.21,Jupiter,0.0448,0.008487337,0.0,Transit
+HATS-52 b,1811.0,13.844,Gas Giant,2017,2.24,Jupiter,1.382,Jupiter,0.02498,0.003832991,0.246,Transit
+ROXs 42 B b,468.0,14.661,Gas Giant,2013,9.0,Jupiter,1.12,Jupiter,157.0,1968.3,0.58,Direct Imaging
+Kepler-929 b,4277.0,14.738,Super Earth,2016,1.41,Earth,1.11,Earth,0.0192,0.0024640656,0.0,Transit
+HD 167042 b,162.0,5.98796,Gas Giant,2007,1.7,Jupiter,1.2,Jupiter,1.32,1.1520876,0.09,Radial Velocity
+Kepler-700 b,4866.0,15.202,Neptune-like,2016,30.0,Earth,0.534,Jupiter,0.3577,0.22149213,0.0,Transit
+TOI-833 b,136.0,11.724,Super Earth,2022,2.15,Earth,1.27,Earth,0.0171,0.0027378509,0.0,Transit
+Kepler-443 b,2617.0,16.207,Neptune-like,2015,6.04,Earth,0.21,Jupiter,0.495,0.4865161,0.11,Transit
+GJ 4276 b,70.0,12.903,Neptune-like,2019,16.57,Earth,0.377,Jupiter,0.082,0.0366872,0.37,Radial Velocity
+HD 219134 b,21.0,5.56911,Super Earth,2015,4.74,Earth,1.602,Earth,0.03876,0.008487337,0.0,Radial Velocity
+K2-14 b,1188.0,15.78,Neptune-like,2015,20.7,Earth,0.429,Jupiter,0.0627,0.022997946,0.14,Transit
+HD 51608 c,114.0,8.17,Neptune-like,2019,14.31,Earth,0.346,Jupiter,0.3809,0.2625599,0.14,Radial Velocity
+Kepler-1768 b,2064.0,13.565,Neptune-like,2021,5.62,Earth,2.233,Earth,0.1286,0.041341547,0.0,Transit
+Kepler-1694 b,1674.0,14.901,Super Earth,2020,1.76,Earth,1.18,Earth,0.0449,0.010677618,0.0,Transit
+Kepler-695 b,2750.0,15.262,Gas Giant,2016,0.196,Jupiter,0.822,Jupiter,0.0374,0.008213553,0.0,Transit
+Kepler-145 c,1849.0,11.977,Gas Giant,2013,0.25,Jupiter,0.385,Jupiter,0.2578,0.117453806,0.11,Transit
+Kepler-1288 b,2656.0,13.199,Super Earth,2016,1.46,Earth,1.12,Earth,0.0435,0.007665982,0.0,Transit
+LTT 3780 c,72.0,13.14,Super Earth,2020,8.6,Earth,0.205,Jupiter,0.07673,0.033675566,0.06,Transit
+HAT-P-66 b,3051.0,13.014,Gas Giant,2016,0.783,Jupiter,1.59,Jupiter,0.04363,0.008213553,0.09,Transit
+OGLE-TR-182 b,8161.0,16.9195,Gas Giant,2007,1.01,Jupiter,1.13,Jupiter,0.051,0.0109514035,0.0,Transit
+HD 143105 b,153.0,6.77005,Gas Giant,2016,1.21,Jupiter,1.22,Jupiter,0.0379,0.006023272,0.07,Radial Velocity
+HIP 116454 b,204.0,10.19,Super Earth,2014,12.7132,Earth,0.22,Jupiter,0.0906,0.024914443,0.2,Transit
+Kepler-1488 b,2955.0,13.146,Super Earth,2016,4.12,Earth,1.86,Earth,0.2285,0.10896646,0.0,Transit
+HD 196067 b,130.0,6.51,Gas Giant,2012,12.5,Jupiter,1.1,Jupiter,5.02,10.0,0.66,Radial Velocity
+Kepler-1588 b,3015.0,13.94,Terrestrial,2016,0.363,Earth,0.76,Earth,0.0726,0.021355236,0.0,Transit
+Kepler-678 b,5957.0,15.161,Neptune-like,2016,23.1,Earth,0.459,Jupiter,0.0732,0.019986311,0.0,Transit
+Kepler-326 d,1591.0,13.734,Super Earth,2014,6.9,Earth,1.21,Earth,0.066,0.018617386,0.0,Transit
+Kepler-1596 b,7001.0,15.632,Super Earth,2016,4.27,Earth,1.9,Earth,0.3237,0.1817933,0.0,Transit
+Kepler-1962 b,2828.0,15.146,Super Earth,2021,1.95,Earth,1.215,Earth,0.0783,0.021902807,0.0,Transit
+Kepler-284 c,3366.0,15.944,Neptune-like,2014,7.32,Earth,0.233,Jupiter,0.213,0.1026694,0.0,Transit
+WASP-80 b,162.0,11.841,Gas Giant,2012,0.538,Jupiter,0.999,Jupiter,0.0344,0.008487337,0.0,Transit
+Kepler-701 b,2525.0,15.056,Neptune-like,2016,8.45,Earth,0.253,Jupiter,0.0895,0.028473647,0.0,Transit
+Kepler-48 b,1001.0,13.174,Super Earth,2012,3.94,Earth,1.88,Earth,0.0528,0.013141684,0.0,Transit
+GJ 680 b,32.0,10.129,Gas Giant,2022,24.43125,Jupiter,1.07,Jupiter,10.121898,47.3,0.38,Radial Velocity
+HAT-P-46 b,948.0,11.997,Gas Giant,2014,0.493,Jupiter,1.284,Jupiter,0.0577,0.0123203285,0.12,Transit
+Kepler-28 c,1430.0,15.13,Neptune-like,2011,1.36,Jupiter,0.303,Jupiter,0.081,0.024640657,0.0,Transit
+WASP-99 b,518.0,9.475,Gas Giant,2014,2.43,Jupiter,1.02,Jupiter,0.0717,0.015879534,0.0,Transit
+Kepler-20 e,922.0,12.61,Terrestrial,2011,3.08,Earth,0.865,Earth,0.0639,0.01670089,0.0,Transit
+91 Aquarii b,144.0,4.23946,Gas Giant,2013,3.2,Jupiter,1.17,Jupiter,0.7,0.4966461,0.03,Radial Velocity
+HD 47366 c,275.0,6.11151,Gas Giant,2016,1.88,Jupiter,1.2,Jupiter,1.97,1.9,0.1,Radial Velocity
+K2-120 b,944.0,14.092,Super Earth,2017,4.7,Earth,2.01,Earth,0.078,0.026283368,0.14,Transit
+Kepler-322 b,1306.0,13.687,Super Earth,2014,1.01,Earth,1.01,Earth,0.027,0.0046543465,0.0,Transit
+HD 25723 b,375.0,5.60075,Gas Giant,2020,2.5,Jupiter,1.18,Jupiter,1.49,1.2511978,0.04,Radial Velocity
+GJ 3341 b,77.0,12.062,Neptune-like,2015,6.6,Earth,0.219,Jupiter,0.089,0.03887748,0.31,Radial Velocity
+Kepler-1767 b,2676.0,16.206,Neptune-like,2021,9.34,Earth,0.269,Jupiter,0.2873,0.16344969,0.0,Transit
+Kepler-198 d,1616.0,13.684,Super Earth,2016,2.96,Earth,1.53,Earth,0.0229,0.003559206,0.0,Transit
+Kepler-1866 b,3186.0,14.418,Super Earth,2021,4.99,Earth,2.082,Earth,0.1016,0.032032855,0.0,Transit
+Kepler-997 b,1525.0,11.521,Super Earth,2016,2.42,Earth,1.36,Earth,0.0397,0.0073921974,0.0,Transit
+GJ 367 b,31.0,10.153,Terrestrial,2021,0.546,Earth,0.718,Earth,0.0071,0.00082135526,0.0,Transit
+Kepler-905 b,1726.0,14.058,Super Earth,2016,2.57,Earth,1.41,Earth,0.0572,0.013963039,0.0,Transit
+Kepler-1932 b,2328.0,15.286,Super Earth,2021,2.91,Earth,1.515,Earth,0.0123,0.0013689254,0.0,Transit
+Kepler-855 b,4914.0,15.157,Gas Giant,2016,0.166,Jupiter,0.745,Jupiter,0.0762,0.02162902,0.0,Transit
+Kepler-851 b,2738.0,15.172,Super Earth,2016,3.46,Earth,1.68,Earth,0.0802,0.023271732,0.0,Transit
+TOI-2076 b,137.0,9.139,Neptune-like,2021,6.89,Earth,0.225,Jupiter,0.0682,0.028473647,0.0,Transit
+Kepler-912 b,6539.0,15.668,Neptune-like,2016,8.25,Earth,0.25,Jupiter,0.0339,0.0068446267,0.0,Transit
+HIP 19976 c,131.0,10.48,Gas Giant,2022,29.89588,Jupiter,1.06,Jupiter,11.460432,46.9,0.41,Radial Velocity
+Kepler-1216 b,4105.0,15.262,Super Earth,2016,2.51,Earth,1.39,Earth,0.0519,0.012046544,0.0,Transit
+K2-62 c,367.0,12.391,Neptune-like,2016,5.22,Earth,2.14,Earth,0.1148,0.044353183,0.0,Transit
+HD 80913 b,200.0,7.49,Gas Giant,2022,23.50131,Jupiter,1.07,Jupiter,9.88693,29.7,0.31,Radial Velocity
+HIP 14810 b,165.0,8.520001,Gas Giant,2005,3.9,Jupiter,1.16,Jupiter,0.0696,0.0183436,0.14,Radial Velocity
+Kepler-338 d,1803.0,12.19,Neptune-like,2014,9.27,Earth,0.268,Jupiter,0.257,0.12156058,0.03,Transit
+Kepler-650 b,2885.0,13.825,Neptune-like,2016,9.06,Earth,0.264,Jupiter,0.0421,0.008213553,0.0,Transit
+K2-183 c,1073.0,12.867,Neptune-like,2018,5.9,Earth,0.205,Jupiter,0.0932,0.02956879,0.0,Transit
+Kepler-964 b,1483.0,14.061,Neptune-like,2016,5.14,Earth,2.12,Earth,0.1063,0.036960986,0.0,Transit
+Kepler-217 b,3603.0,13.155,Neptune-like,2014,5.6,Earth,2.23,Earth,0.065,0.014784395,0.0,Transit
+Kepler-258 b,1879.0,15.49,Neptune-like,2014,15.5,Earth,0.362,Jupiter,0.103,0.03613963,0.0,Transit
+K2-25 b,147.0,16.21,Neptune-like,2015,24.5,Earth,0.306,Jupiter,0.0287,0.009582478,0.43,Transit
+WASP-78 b,2460.0,11.965,Gas Giant,2012,1.11,Jupiter,1.93,Jupiter,0.03488,0.006023272,0.0,Transit
+HR 8799 c,135.0,5.98,Gas Giant,2008,10.0,Jupiter,1.2,Jupiter,38.0,189.0,0.5,Direct Imaging
+11 Ursae Minoris b,409.0,5.013,Gas Giant,2009,14.74,Jupiter,1.09,Jupiter,1.53,1.4,0.08,Radial Velocity
+HD 95872 b,236.0,9.955,Gas Giant,2015,3.74,Jupiter,1.16,Jupiter,5.15,12.0,0.06,Radial Velocity
+OGLE-2018-BLG-0740L b,10438.0,18.21,Gas Giant,2019,4.8,Jupiter,1.15,Jupiter,5.0,15.0,0.0,Gravitational Microlensing
+HD 23596 b,170.0,7.26122,Gas Giant,2003,11.56265,Jupiter,1.11,Jupiter,2.692222,4.2,0.28,Radial Velocity
+Kepler-1451 b,3454.0,15.313,Neptune-like,2016,11.2,Earth,0.299,Jupiter,0.2101,0.09746748,0.0,Transit
+HD 181234 b,156.0,8.59,Gas Giant,2019,9.37932,Jupiter,1.12,Jupiter,7.420228,20.8,0.73,Radial Velocity
+K2-138 g,661.0,12.246,Neptune-like,2021,4.32,Earth,0.269,Jupiter,0.23109,0.114989735,0.06,Transit
+Kepler-291 c,5827.0,16.218,Super Earth,2014,4.19,Earth,1.88,Earth,0.065,0.015605749,0.0,Transit
+TOI-2136 b,109.0,14.32,Super Earth,2022,6.37,Earth,2.19,Earth,0.057,0.02162902,0.0,Transit
+HD 142245 b,317.0,7.46,Gas Giant,2011,3.07,Jupiter,1.17,Jupiter,2.78,3.6,0.0,Radial Velocity
+Kepler-971 b,1104.0,13.483,Neptune-like,2016,5.18,Earth,2.13,Earth,0.0827,0.026283368,0.0,Transit
+HD 156098 c,157.0,5.53,Gas Giant,2022,5.22768,Jupiter,1.14,Jupiter,8.301568,21.5,0.39,Radial Velocity
+KOI-1831 d,1636.0,14.222,Super Earth,2021,2.23,Earth,1.13,Earth,0.1949,0.0936345,0.0,Transit
+KELT-4 A b,711.0,9.98,Gas Giant,2016,0.902,Jupiter,1.699,Jupiter,0.04317,0.008213553,0.0,Transit
+Kepler-175 c,4281.0,15.225,Neptune-like,2014,9.8,Earth,0.277,Jupiter,0.213,0.09308693,0.0,Transit
+Epsilon Indi A b,12.0,4.69,Gas Giant,2019,3.25,Jupiter,1.17,Jupiter,11.55,45.2,0.26,Radial Velocity
+Kepler-37 b,209.0,9.770001,Super Earth,2013,3.1783,Earth,0.296,Earth,0.1003,0.0366872,0.0,Transit
+Kepler-1867 b,2220.0,13.549,Super Earth,2021,1.65,Earth,1.16,Earth,0.0872,0.027104722,0.0,Transit
+HD 220689 b,153.0,7.74,Gas Giant,2012,1.118,Jupiter,1.23,Jupiter,3.396,6.2,0.05,Radial Velocity
+Kepler-311 c,2540.0,13.902,Super Earth,2014,2.63,Earth,1.43,Earth,0.145,0.053935662,0.0,Transit
+Kepler-142 b,1790.0,13.277,Super Earth,2014,4.62,Earth,1.99,Earth,0.032,0.0054757018,0.0,Transit
+Kepler-353 c,1255.0,16.126,Super Earth,2014,2.48,Earth,1.38,Earth,0.065,0.022997946,0.0,Transit
+HD 86226 b,149.0,7.93,Gas Giant,2009,0.45,Jupiter,1.28,Jupiter,2.73,4.5,0.06,Radial Velocity
+Kepler-1574 b,4515.0,15.188,Super Earth,2016,2.21,Earth,1.29,Earth,0.0743,0.01889117,0.0,Transit
+Kepler-174 b,1255.0,14.53,Super Earth,2014,4.5,Earth,1.96,Earth,0.1,0.03832991,0.0,Transit
+Kepler-107 d,1716.0,12.543,Super Earth,2014,3.8,Earth,0.86,Earth,0.08377,0.021902807,0.0,Transit
+TOI-2260 b,330.0,10.474,Super Earth,2022,3.26,Earth,1.62,Earth,0.0097,0.0010951404,0.0,Transit
+K2-413 c,930.0,15.013,Super Earth,2022,2.05,Earth,1.233,Earth,0.0426,0.01451061,0.0,Transit
+HD 134987 c,85.0,6.47,Gas Giant,2009,0.82,Jupiter,1.24,Jupiter,5.8,13.7,0.12,Radial Velocity
+HAT-P-15 b,628.0,12.41,Gas Giant,2010,1.94,Jupiter,1.06,Jupiter,0.0965,0.029842572,0.19,Transit
+Kepler-462 b,1946.0,11.632,Gas Giant,2016,0.16959,Jupiter,0.268,Jupiter,0.4172,0.23189595,0.04,Transit
+Kepler-220 e,558.0,13.049,Super Earth,2014,2.33,Earth,1.33,Earth,0.226,0.12566735,0.0,Transit
+Kepler-1776 b,2252.0,13.68,Neptune-like,2021,7.33,Earth,0.233,Jupiter,0.2124,0.09582478,0.0,Transit
+HD 190007 b,41.0,7.46,Neptune-like,2020,16.46,Earth,0.375,Jupiter,0.092,0.032032855,0.14,Radial Velocity
+Kepler-465 b,1804.0,12.651,Neptune-like,2016,9.01,Earth,0.263,Jupiter,0.0953,0.027104722,0.0,Transit
+Kepler-47 c,3344.0,15.31,Neptune-like,2012,3.17,Earth,0.415,Jupiter,0.9638,0.8301164,0.04,Transit
+HD 38283 b,124.0,6.69,Gas Giant,2010,0.4,Jupiter,1.25,Jupiter,1.02,0.99438745,0.41,Radial Velocity
+HD 21749 c,53.0,8.08,Super Earth,2019,3.7,Earth,0.892,Earth,0.0695,0.021355236,0.0,Transit
+Kepler-1153 b,3652.0,15.767,Super Earth,2016,3.64,Earth,1.73,Earth,0.0277,0.004928131,0.0,Transit
+HD 19994 b,73.0,5.06345,Gas Giant,2003,1.37,Jupiter,1.21,Jupiter,1.305,1.276386,0.06,Radial Velocity
+HD 103197 b,186.0,9.4,Neptune-like,2009,28.6047,Earth,0.52,Jupiter,0.25,0.13086927,0.0,Radial Velocity
+Kepler-1429 b,3960.0,15.053,Super Earth,2016,2.21,Earth,1.29,Earth,0.055,0.0123203285,0.0,Transit
+NGTS-17 b,3393.0,14.412,Gas Giant,2021,0.764,Jupiter,1.24,Jupiter,0.0391,0.008761123,0.0,Transit
+Kepler-612 b,4715.0,15.191,Neptune-like,2016,8.45,Earth,0.253,Jupiter,0.0452,0.010130048,0.0,Transit
+Kepler-122 b,3352.0,14.403,Neptune-like,2014,6.08,Earth,0.209,Jupiter,0.064,0.015879534,0.0,Transit
+TOI-4342 b,201.0,12.669,Neptune-like,2023,5.76,Earth,0.202,Jupiter,0.05251,0.015058179,0.0,Transit
+Kepler-750 c,4228.0,14.634,Super Earth,2016,3.26,Earth,1.62,Earth,0.0533,0.011225188,0.0,Transit
+Kepler-1408 b,1745.0,12.124,Terrestrial,2016,0.64,Earth,0.89,Earth,0.0425,0.008213553,0.0,Transit
+HD 37605 c,153.0,8.67,Gas Giant,2012,3.19,Jupiter,1.17,Jupiter,3.74,7.5,0.03,Radial Velocity
+BD-06 1339 b,66.0,9.7,Neptune-like,2013,8.5,Earth,0.254,Jupiter,0.0428,0.010677618,0.0,Radial Velocity
+HIP 94235 b,191.0,8.31,Neptune-like,2022,1.19247,Jupiter,0.268,Jupiter,0.0787,0.021081451,0.32,Transit
+Kepler-169 b,1326.0,14.424,Super Earth,2014,1.51,Earth,1.13,Earth,0.04,0.009034907,0.0,Transit
+Kepler-1938 b,1374.0,15.246,Super Earth,2021,4.0,Earth,1.828,Earth,0.0938,0.035865847,0.0,Transit
+Kepler-31 c,5430.0,15.496,Gas Giant,2011,4.7,Jupiter,0.473,Jupiter,0.26,0.11663244,0.0,Transit
+Kepler-1595 b,2756.0,15.508,Super Earth,2016,2.04,Earth,1.23,Earth,0.051,0.012594113,0.0,Transit
+Tau Ceti h,12.0,3.49607,Super Earth,2017,1.83,Earth,1.19,Earth,0.243,0.13524984,0.23,Radial Velocity
+Beta Cancri b,290.0,3.51012,Gas Giant,2014,7.8,Jupiter,1.12,Jupiter,1.7,1.7,0.08,Radial Velocity
+Kepler-307 c,1878.0,14.149,Neptune-like,2013,3.64,Earth,2.2,Earth,0.1068,0.035865847,0.0,Transit
+Kepler-293 c,3179.0,15.452,Neptune-like,2014,14.0,Earth,0.342,Jupiter,0.286,0.14839152,0.0,Transit
+Kepler-1619 b,2397.0,13.438,Terrestrial,2016,0.363,Earth,0.76,Earth,0.1611,0.06461328,0.0,Transit
+Kepler-1716 b,638.0,13.129,Neptune-like,2021,6.46,Earth,0.216,Jupiter,0.1916,0.09746748,0.0,Transit
+KELT-19 A b,980.0,9.857,Gas Giant,2017,4.07,Jupiter,1.91,Jupiter,0.0637,0.012594113,0.0,Transit
+Kepler-417 c,3177.0,15.864,Neptune-like,2014,7.7,Earth,0.24,Jupiter,0.1194,0.043531828,0.0,Transit Timing Variations
+WASP-13 b,742.0,10.424,Gas Giant,2009,0.36,Jupiter,1.22,Jupiter,0.05362,0.012046544,0.0,Transit
+Kepler-324 c,1636.0,14.222,Neptune-like,2014,10.1,Earth,0.281,Jupiter,0.26,0.14182067,0.0,Transit
+Kepler-858 b,974.0,12.568,Neptune-like,2016,21.1,Earth,0.434,Jupiter,0.3403,0.20835043,0.0,Transit
+Kepler-362 b,3557.0,14.608,Terrestrial,2014,0.615,Earth,0.88,Earth,0.087,0.028199865,0.0,Transit
+K2-99 b,1694.0,11.149,Gas Giant,2016,0.97,Jupiter,1.046,Jupiter,0.1597,0.050102666,0.19,Transit
+HAT-P-1 b,519.0,9.827,Gas Giant,2006,0.525,Jupiter,1.319,Jupiter,0.05561,0.0123203285,0.0,Transit
+Kepler-1001 b,3030.0,15.582,Neptune-like,2016,10.1,Earth,0.281,Jupiter,0.1129,0.039151266,0.0,Transit
+K2-243 b,871.0,10.971,Neptune-like,2018,5.35,Earth,2.17,Earth,0.1087,0.031485286,0.0,Transit
+HATS-27 b,2665.0,12.782,Gas Giant,2016,0.53,Jupiter,1.5,Jupiter,0.0611,0.012594113,0.581,Transit
+Kepler-243 b,2263.0,15.159,Neptune-like,2014,6.57,Earth,0.219,Jupiter,0.062,0.015605749,0.0,Transit
+Kepler-342 e,2550.0,13.2,Terrestrial,2016,0.615,Earth,0.88,Earth,0.0293,0.0043805614,0.0,Transit
+Kepler-140 b,1905.0,13.018,Super Earth,2014,3.22,Earth,1.61,Earth,0.045,0.009034907,0.0,Transit
+Kepler-1099 b,3336.0,15.137,Neptune-like,2016,8.4,Earth,0.252,Jupiter,0.0337,0.006023272,0.0,Transit
+EPIC 249893012 b,1048.0,11.429,Super Earth,2020,8.75,Earth,1.95,Earth,0.047,0.009856262,0.06,Transit
+Kepler-1856 b,2769.0,15.621,Super Earth,2021,3.66,Earth,1.734,Earth,0.0215,0.003559206,0.0,Transit
+TYC 8998-760-1 c,309.0,11.124,Gas Giant,2020,6.0,Jupiter,1.1,Jupiter,320.0,5727.6,0.0,Direct Imaging
+Kepler-111 b,2144.0,13.543,Super Earth,2014,3.12,Earth,1.58,Earth,0.046,0.009034907,0.0,Transit
+Kepler-1637 b,1850.0,13.375,Terrestrial,2016,0.64,Earth,0.89,Earth,0.0596,0.01670089,0.0,Transit
+Kepler-461 b,2258.0,13.457,Neptune-like,2016,7.18,Earth,0.23,Jupiter,0.0821,0.022724163,0.0,Transit
+Kepler-115 c,2034.0,13.545,Neptune-like,2014,7.27,Earth,0.232,Jupiter,0.087,0.024640657,0.0,Transit
+Kepler-1038 c,1905.0,15.03,Super Earth,2021,2.59,Earth,1.416,Earth,0.0692,0.01943874,0.0,Transit
+Kepler-876 b,2678.0,15.647,Super Earth,2016,2.63,Earth,1.43,Earth,0.0549,0.013963039,0.0,Transit
+Kepler-769 c,3815.0,14.984,Super Earth,2016,3.86,Earth,1.79,Earth,0.1297,0.043805614,0.0,Transit
+K2-269 b,1177.0,11.784,Super Earth,2018,3.09,Earth,1.57,Earth,0.0531,0.011225188,0.0,Transit
+HATS-68 b,1970.0,12.312,Gas Giant,2018,1.29,Jupiter,1.232,Jupiter,0.05071,0.009856262,0.04,Transit
+Kepler-223 d,6066.0,15.69,Neptune-like,2014,8.0,Earth,0.467,Jupiter,0.1201,0.04052019,0.04,Transit
+Kepler-304 b,1418.0,15.065,Neptune-like,2014,8.55,Earth,0.255,Jupiter,0.039,0.009034907,0.0,Transit
+Kepler-933 b,3318.0,15.614,Neptune-like,2016,6.62,Earth,0.219,Jupiter,0.1041,0.03887748,0.0,Transit
+HD 28185 c,128.0,7.8,Gas Giant,2022,19.58437,Jupiter,1.08,Jupiter,13.109497,47.7,0.12,Radial Velocity
+Kepler-296 d,545.0,16.363,Neptune-like,2014,5.02,Earth,2.09,Earth,0.118,0.05448323,0.33,Transit
+HD 37124 d,103.0,7.68,Gas Giant,2005,0.696,Jupiter,1.25,Jupiter,2.807,5.1,0.16,Radial Velocity
+HD 1605 b,290.0,7.52,Gas Giant,2015,0.934,Jupiter,1.23,Jupiter,1.492,1.6,0.1,Radial Velocity
+WASP-49 b,635.0,11.352,Gas Giant,2012,0.37,Jupiter,1.11,Jupiter,0.0379,0.007665982,0.0,Transit
+K2-127 b,2316.0,15.041,Gas Giant,2017,0.167,Jupiter,0.747,Jupiter,0.0411,0.009856262,0.12,Transit
+Kepler-934 b,1986.0,15.238,Super Earth,2016,5.02,Earth,2.09,Earth,0.2658,0.15249829,0.0,Transit
+Kepler-829 b,3503.0,14.973,Neptune-like,2016,5.1,Earth,2.11,Earth,0.0678,0.01889117,0.0,Transit
+HATS-35 b,1678.0,12.609,Gas Giant,2016,1.222,Jupiter,1.464,Jupiter,0.03199,0.004928131,0.306,Transit
+DMPP-1 e,204.0,7.98,Super Earth,2019,4.13,Earth,1.86,Earth,0.0651,0.015058179,0.07,Radial Velocity
+Kepler-1946 b,3269.0,15.508,Neptune-like,2021,6.75,Earth,0.222,Jupiter,0.0394,0.008213553,0.0,Transit
+CoRoT-13 b,3748.0,15.005,Gas Giant,2010,1.308,Jupiter,0.885,Jupiter,0.051,0.0109514035,0.0,Transit
+HD 19615 b,865.0,6.55594,Gas Giant,2022,8.5,Jupiter,1.12,Jupiter,1.1,1.100616,0.2,Radial Velocity
+Kepler-254 b,4532.0,16.012,Neptune-like,2014,14.3,Earth,0.345,Jupiter,0.064,0.015879534,0.0,Transit
+HATS-47 b,981.0,14.602,Gas Giant,2020,0.369,Jupiter,1.117,Jupiter,0.04269,0.010677618,0.088,Transit
+Kepler-1141 b,1284.0,12.403,Terrestrial,2016,0.477,Earth,0.82,Earth,0.0345,0.0062970566,0.0,Transit
+HD 16905 b,130.0,9.44,Gas Giant,2022,9.07864,Jupiter,1.12,Jupiter,6.469422,18.4,0.66,Radial Velocity
+HD 211403 b,271.0,8.48,Gas Giant,2021,5.54,Jupiter,1.14,Jupiter,0.768,0.61273104,0.08,Radial Velocity
+WASP-162 b,1014.0,12.213,Gas Giant,2018,5.2,Jupiter,1.0,Jupiter,0.0871,0.026283368,0.43,Transit
+Kepler-1031 b,2228.0,13.877,Terrestrial,2016,0.59,Earth,0.87,Earth,0.0218,0.003285421,0.0,Transit
+Kepler-1096 b,1233.0,15.438,Super Earth,2016,2.07,Earth,1.24,Earth,0.034,0.007939767,0.0,Transit
+HD 109988 b,139.0,8.9,Gas Giant,2022,21.16046,Jupiter,1.08,Jupiter,12.511098,46.9,0.06,Radial Velocity
+Kepler-1815 b,3284.0,15.621,Neptune-like,2021,7.99,Earth,0.245,Jupiter,0.0984,0.03340178,0.0,Transit
+Kepler-407 b,1104.0,12.603,Super Earth,2014,3.2,Earth,1.07,Earth,0.0149,0.0019164955,0.0,Transit
+Kepler-151 b,2120.0,14.957,Neptune-like,2014,9.59,Earth,0.273,Jupiter,0.116,0.04161533,0.0,Transit
+K2-136 c,193.0,11.101,Neptune-like,2017,8.8,Earth,0.26,Jupiter,0.11728,0.047364816,0.13,Transit
+HD 38529 b,138.0,5.92848,Gas Giant,2000,0.64923,Jupiter,1.25,Jupiter,0.114551,0.039151266,0.26,Radial Velocity
+Kepler-418 b,3270.0,14.824,Gas Giant,2014,1.1,Jupiter,1.2,Jupiter,0.3779,0.23737165,0.2,Transit
+WASP-6 b,643.0,11.907,Gas Giant,2009,0.37,Jupiter,1.03,Jupiter,0.04217,0.009308693,0.05,Transit
+HD 5278 c,188.0,7.94,Neptune-like,2021,18.4,Earth,0.401,Jupiter,0.2416,0.1119781,0.07,Radial Velocity
+Kepler-834 b,2068.0,16.211,Super Earth,2016,4.74,Earth,2.02,Earth,0.0862,0.036413416,0.0,Transit
+Kepler-804 c,2119.0,13.864,Super Earth,2016,1.55,Earth,1.14,Earth,0.0872,0.026557151,0.0,Transit
+Kepler-824 b,3919.0,15.051,Super Earth,2016,4.16,Earth,1.87,Earth,0.055,0.0123203285,0.0,Transit
+CoRoT-20 c,2753.0,14.63,Gas Giant,2018,17.0,Jupiter,1.09,Jupiter,2.9,4.6,0.6,Radial Velocity
+Kepler-275 d,6636.0,15.289,Neptune-like,2014,11.1,Earth,0.297,Jupiter,0.224,0.097741276,0.0,Transit
+Kepler-221 d,1257.0,13.97,Neptune-like,2014,7.9,Earth,0.244,Jupiter,0.087,0.027378507,0.0,Transit
+GJ 740 b,36.0,9.22,Super Earth,2021,2.96,Earth,1.53,Earth,0.029,0.006570842,0.24,Radial Velocity
+Kepler-330 b,2341.0,15.569,Super Earth,2014,2.39,Earth,1.35,Earth,0.075,0.022724163,0.0,Transit
+HD 147513 b,42.0,5.37,Gas Giant,2003,1.21,Jupiter,1.22,Jupiter,1.32,1.4,0.26,Radial Velocity
+HD 10180 h,127.0,7.33,Gas Giant,2010,0.203,Jupiter,0.838,Jupiter,3.381,6.0,0.1,Radial Velocity
+Kepler-1184 b,3777.0,14.99,Neptune-like,2016,7.65,Earth,0.239,Jupiter,0.2863,0.1467488,0.0,Transit
+GJ 3470 b,96.0,12.332,Neptune-like,2012,13.9,Earth,0.408,Jupiter,0.0355,0.009034907,0.02,Radial Velocity
+HAT-P-64 b,2126.0,12.855,Gas Giant,2021,0.58,Jupiter,1.703,Jupiter,0.05387,0.0109514035,0.101,Transit
+Kepler-1203 b,1034.0,15.385,Super Earth,2016,1.2,Earth,1.06,Earth,0.0114,0.0016427105,0.0,Transit
+HD 80653 b,358.0,9.452,Super Earth,2020,5.6,Earth,1.613,Earth,0.0166,0.0019164955,0.0,Transit
+Kepler-1414 b,1862.0,14.989,Super Earth,2016,2.04,Earth,1.23,Earth,0.0426,0.009582478,0.0,Transit
+TOI-942 c,498.0,11.982,Neptune-like,2020,2.5,Jupiter,0.517,Jupiter,0.0847,0.027926078,0.0,Transit
+Kepler-1171 b,1869.0,11.647,Neptune-like,2016,7.08,Earth,0.228,Jupiter,0.0284,0.003832991,0.0,Transit
+GJ 3634 b,66.0,11.938,Neptune-like,2010,8.4,Earth,0.253,Jupiter,0.0287,0.007118412,0.08,Radial Velocity
+Kepler-321 c,1254.0,12.918,Neptune-like,2014,5.99,Earth,0.207,Jupiter,0.11,0.035865847,0.0,Transit
+WASP-177 b,577.0,12.312,Gas Giant,2019,0.508,Jupiter,1.58,Jupiter,0.03957,0.008487337,0.0,Transit
+Kepler-68 b,470.0,10.077,Neptune-like,2013,7.65,Earth,0.21,Jupiter,0.0617,0.014784395,0.0,Transit
+HD 32518 b,398.0,6.43005,Gas Giant,2009,3.04,Jupiter,1.17,Jupiter,0.59,0.4312115,0.01,Radial Velocity
+Kepler-717 b,9151.0,15.756,Neptune-like,2016,6.44,Earth,0.216,Jupiter,0.052,0.012046544,0.0,Transit
+Kepler-186 c,579.0,15.138,Super Earth,2014,2.1,Earth,1.25,Earth,0.0451,0.019986311,0.0,Transit
+HD 189567 c,58.0,6.074,Neptune-like,2021,7.0,Earth,0.227,Jupiter,0.197,0.092265576,0.16,Radial Velocity
+Kepler-129 c,1334.0,11.809,Gas Giant,2014,0.13529,Jupiter,0.225,Jupiter,0.39,0.22505133,0.2,Transit
+OGLE-2017-BLG-0406L b,16962.0,26.1,Gas Giant,2020,0.41,Jupiter,1.27,Jupiter,3.5,8.8,0.0,Gravitational Microlensing
+Kepler-1222 b,1354.0,14.21,Terrestrial,2016,0.418,Earth,0.79,Earth,0.0282,0.005201916,0.0,Transit
+Kepler-82 f,2950.0,15.131,Neptune-like,2019,20.9,Earth,0.432,Jupiter,0.3395,0.20725529,0.0,Transit Timing Variations
+Kepler-576 b,2014.0,14.627,Neptune-like,2016,10.7,Earth,0.292,Jupiter,0.179,0.081861734,0.0,Transit
+HD 70642 b,95.0,7.17,Gas Giant,2003,1.993,Jupiter,1.19,Jupiter,3.318,5.8,0.18,Radial Velocity
+HD 215152 b,70.0,8.11,Super Earth,2018,1.819,Earth,1.19,Earth,0.057638,0.015879534,0.0,Radial Velocity
+Kepler-1103 b,4345.0,14.294,Neptune-like,2016,5.77,Earth,0.203,Jupiter,0.1473,0.054209445,0.0,Transit
+K2-75 b,1833.0,12.803,Neptune-like,2016,7.61,Earth,0.238,Jupiter,0.081,0.021355236,0.0,Transit
+Kepler-1107 b,1399.0,14.315,Super Earth,2016,2.36,Earth,1.34,Earth,0.0126,0.0016427105,0.0,Transit
+Kepler-58 d,3162.0,15.086,Neptune-like,2014,8.96,Earth,0.262,Jupiter,0.236,0.109787814,0.0,Transit
+Kepler-119 b,2290.0,14.375,Neptune-like,2014,12.6,Earth,0.321,Jupiter,0.035,0.006570842,0.0,Transit
+Gl 378 b,49.0,10.03,Neptune-like,2019,13.02,Earth,0.327,Jupiter,0.039435,0.010403832,0.11,Radial Velocity
+HD 2638 b,179.0,9.44,Gas Giant,2005,0.42,Jupiter,1.28,Jupiter,0.04,0.009308693,0.0,Radial Velocity
+CoRoT-11 b,2137.0,12.897,Gas Giant,2010,2.33,Jupiter,1.43,Jupiter,0.0436,0.008213553,0.0,Transit
+Kepler-263 b,2462.0,15.435,Neptune-like,2014,7.61,Earth,0.238,Jupiter,0.12,0.045448326,0.0,Transit
+Kepler-1048 b,1814.0,15.138,Super Earth,2016,3.22,Earth,1.61,Earth,0.059,0.01889117,0.0,Transit
+HAT-P-54 b,469.0,13.398,Gas Giant,2015,0.76,Jupiter,0.944,Jupiter,0.04117,0.010403832,0.074,Transit
+Kepler-1213 b,2635.0,13.416,Super Earth,2016,1.81,Earth,1.19,Earth,0.0635,0.01451061,0.0,Transit
+Kepler-130 c,1033.0,11.572,Neptune-like,2014,8.75,Earth,0.259,Jupiter,0.178,0.075290896,0.0,Transit
+HD 25171 b,181.0,7.77,Gas Giant,2010,0.915,Jupiter,1.24,Jupiter,2.971,4.9,0.04,Radial Velocity
+Kepler-1328 b,2654.0,13.969,Terrestrial,2016,0.904,Earth,0.98,Earth,0.0529,0.0123203285,0.0,Transit
+KIC 5095269 b,3877.0,13.595,Gas Giant,2017,7.693,Jupiter,1.13,Jupiter,0.8,0.6507871,0.06,Eclipse Timing Variations
+OGLE-2018-BLG-1185L b,24139.0,29.3,Neptune-like,2021,8.4,Earth,0.253,Jupiter,1.54,3.1,0.0,Gravitational Microlensing
+K2-138 b,661.0,12.246,Super Earth,2017,3.1,Earth,1.51,Earth,0.03385,0.006570842,0.05,Transit
+TOI-3757 b,591.0,14.812,Gas Giant,2022,0.26838,Jupiter,1.071,Jupiter,0.03845,0.009308693,0.14,Transit
+Kepler-1531 b,2174.0,13.202,Super Earth,2016,1.41,Earth,1.11,Earth,0.022,0.003011636,0.0,Transit
+HIP 21152 b,142.0,6.37009,Gas Giant,2022,24.0,Jupiter,1.07,Jupiter,17.0,60.3,0.36,Direct Imaging
+Kepler-163 c,2250.0,14.467,Neptune-like,2014,5.73,Earth,0.202,Jupiter,0.152,0.05831622,0.0,Transit
+WASP-69 b,163.0,9.873,Gas Giant,2014,0.29,Jupiter,1.11,Jupiter,0.04525,0.010677618,0.0,Transit
+BD+20 2457 c,5023.0,9.743,Gas Giant,2009,12.47,Jupiter,1.1,Jupiter,2.01,1.7,0.18,Radial Velocity
+Kepler-630 b,2739.0,14.001,Neptune-like,2016,10.2,Earth,0.284,Jupiter,0.5729,0.4421629,0.0,Transit
+Kepler-973 b,1072.0,13.478,Super Earth,2016,4.5,Earth,1.96,Earth,0.2508,0.1357974,0.0,Transit
+HD 93083 b,93.0,8.3,Gas Giant,2005,0.37,Jupiter,1.2,Jupiter,0.477,0.3931554,0.14,Radial Velocity
+WASP-52 b,570.0,12.192,Gas Giant,2012,0.46,Jupiter,1.27,Jupiter,0.0272,0.0046543465,0.0,Transit
+Kepler-1089 b,846.0,16.233,Super Earth,2016,4.01,Earth,1.83,Earth,0.0497,0.013963039,0.0,Transit
+MASCARA-4 b,557.0,8.191,Gas Giant,2020,3.1,Jupiter,1.53,Jupiter,0.047,0.007665982,0.0,Transit
+Kepler-23 d,2726.0,13.567,Super Earth,2014,17.6,Earth,2.2,Earth,0.124,0.041889116,0.08,Transit
+HD 13724 c,142.0,7.89,Gas Giant,2022,0.16127,Jupiter,0.733,Jupiter,0.534309,0.38932237,0.65,Radial Velocity
+Kepler-944 b,4402.0,15.636,Neptune-like,2016,7.41,Earth,0.235,Jupiter,0.2288,0.11854894,0.0,Transit
+HIP 91258 b,150.0,8.65,Gas Giant,2013,1.09,Jupiter,1.23,Jupiter,0.06,0.013963039,0.02,Radial Velocity
+WASP-132 b,401.0,11.938,Gas Giant,2016,0.41,Jupiter,0.897,Jupiter,0.067,0.01943874,0.07,Transit
+8 Ursae Minoris b,530.0,6.83295,Gas Giant,2015,1.31,Jupiter,1.22,Jupiter,0.49,0.25571528,0.06,Radial Velocity
+Kepler-632 b,1138.0,13.442,Neptune-like,2016,5.52,Earth,2.21,Earth,0.1885,0.08487337,0.0,Transit
+TOI-411 c,205.0,8.270001,Neptune-like,2022,7.95,Earth,0.244,Jupiter,0.0939,0.026283368,0.16,Transit
+Kepler-897 b,4956.0,15.177,Neptune-like,2016,6.3,Earth,0.213,Jupiter,0.077,0.021902807,0.0,Transit
+HIP 75092 b,266.0,7.11,Gas Giant,2021,1.79,Jupiter,1.2,Jupiter,2.02,2.5,0.42,Radial Velocity
+GJ 486 b,26.0,11.39,Super Earth,2021,2.82,Earth,1.305,Earth,0.01734,0.0041067763,0.05,Radial Velocity
+Kepler-1733 b,6787.0,15.612,Neptune-like,2021,12.8,Earth,0.324,Jupiter,0.0933,0.025188226,0.0,Transit
+Kepler-1322 b,4405.0,15.876,Super Earth,2016,3.22,Earth,1.61,Earth,0.0183,0.0027378509,0.0,Transit
+HR 8799 e,135.0,5.98,Gas Giant,2010,10.0,Jupiter,1.17,Jupiter,16.4,57.0,0.15,Direct Imaging
+Kepler-991 b,1271.0,15.626,Neptune-like,2016,6.99,Earth,0.227,Jupiter,0.3104,0.2258727,0.0,Transit
+Kepler-1145 b,2257.0,15.471,Super Earth,2016,2.54,Earth,1.4,Earth,0.0443,0.0109514035,0.0,Transit
+HD 213472 b,210.0,8.17,Gas Giant,2021,3.5,Jupiter,1.17,Jupiter,13.0,46.6,0.53,Radial Velocity
+K2-270 b,915.0,13.847,Super Earth,2018,2.48,Earth,1.38,Earth,0.0247,0.0041067763,0.0,Transit
+K2-117 b,332.0,14.639,Super Earth,2017,4.78,Earth,2.03,Earth,0.0189,0.003559206,0.06,Transit
+WASP-161 b,1119.0,11.079,Gas Giant,2018,2.49,Jupiter,1.143,Jupiter,0.0673,0.014784395,0.0,Transit
+TOI-178 e,205.0,11.955,Neptune-like,2021,3.86,Earth,2.207,Earth,0.0783,0.027378507,0.0,Transit
+HD 39194 d,86.0,8.09,Super Earth,2021,4.0,Earth,1.83,Earth,0.185,0.09281315,0.333,Radial Velocity
+GJ 393 b,23.0,9.65,Super Earth,2021,1.71,Earth,1.17,Earth,0.05402,0.019164955,0.0,Radial Velocity
+Kepler-249 c,621.0,16.37,Super Earth,2014,2.89,Earth,1.51,Earth,0.058,0.01943874,0.0,Transit
+Kepler-1284 b,2878.0,15.912,Super Earth,2016,1.92,Earth,1.21,Earth,0.0143,0.0019164955,0.0,Transit
+HATS-67 b,3132.0,13.698,Gas Giant,2018,1.45,Jupiter,1.685,Jupiter,0.03032,0.0043805614,0.06,Transit
+Kepler-643 b,3469.0,13.988,Gas Giant,2016,1.01,Jupiter,0.906,Jupiter,0.126,0.044626966,0.37,Transit
+HD 163607 b,221.0,8.0,Gas Giant,2010,0.7836,Jupiter,1.24,Jupiter,0.362,0.20588636,0.74,Radial Velocity
+Kepler-309 c,1776.0,15.418,Neptune-like,2014,6.85,Earth,0.224,Jupiter,0.401,0.28856948,0.0,Transit
+GJ 887 c,11.0,7.56,Neptune-like,2020,7.6,Earth,0.238,Jupiter,0.12,0.059685145,0.0,Radial Velocity
+HD 216536 b,1227.0,9.229,Gas Giant,2015,1.05,Jupiter,1.23,Jupiter,0.61,0.40684465,0.38,Radial Velocity
+K2-158 c,644.0,11.774,Super Earth,2018,2.18,Earth,1.28,Earth,0.0622,0.01615332,0.0,Transit
+HD 134060 b,78.0,6.29,Neptune-like,2019,10.1,Earth,0.282,Jupiter,0.0444,0.009034907,0.45,Radial Velocity
+WASP-144 b,1160.0,13.085,Gas Giant,2018,0.44,Jupiter,0.85,Jupiter,0.0316,0.0062970566,0.0,Transit
+GJ 676 A d,52.0,9.58,Super Earth,2012,3.79832,Earth,1.77,Earth,0.039322,0.009856262,0.19,Radial Velocity
+HD 74156 b,188.0,7.61,Gas Giant,2003,1.67333,Jupiter,1.2,Jupiter,0.280148,0.1412731,0.64,Radial Velocity
+Kepler-655 b,2455.0,13.568,Neptune-like,2016,7.8,Earth,0.242,Jupiter,0.2559,0.12703627,0.0,Transit
+BD+20 594 b,585.0,10.849,Neptune-like,2016,22.2481,Earth,0.23,Jupiter,0.241,0.11416838,0.0,Transit
+Kepler-605 c,1816.0,14.376,Terrestrial,2016,0.566,Earth,0.86,Earth,0.033,0.006570842,0.0,Transit
+Kepler-1233 b,3845.0,14.82,Neptune-like,2016,7.27,Earth,0.232,Jupiter,0.263,0.123477064,0.0,Transit
+HD 179079 b,227.0,7.95,Neptune-like,2008,25.74423,Earth,0.488,Jupiter,0.1214,0.039698835,0.05,Radial Velocity
+GJ 480 b,46.0,11.49,Neptune-like,2020,13.2,Earth,0.33,Jupiter,0.068,0.026283368,0.1,Radial Velocity
+Kepler-203 b,2294.0,14.14,Neptune-like,2014,7.13,Earth,0.229,Jupiter,0.043,0.008761123,0.0,Transit
+USco1621 b,450.0,15.543,Gas Giant,2019,16.0,Jupiter,1.09,Jupiter,2880.0,257742.3,0.0,Direct Imaging
+Kepler-102 e,352.0,12.072,Super Earth,2013,8.93,Earth,2.22,Earth,0.1162,0.044079397,0.0,Transit
+TOI-564 b,651.0,11.097,Gas Giant,2020,1.463,Jupiter,1.02,Jupiter,0.02734,0.0046543465,0.07,Transit
+Kepler-398 c,579.0,13.499,Super Earth,2014,1.01,Earth,1.01,Earth,0.087,0.031211497,0.0,Transit
+Kepler-1626 b,4465.0,14.357,Super Earth,2016,4.74,Earth,2.02,Earth,0.0537,0.011225188,0.0,Transit
+HD 25912 c,160.0,8.2,Gas Giant,2022,16.52835,Jupiter,1.09,Jupiter,17.779459,72.1,0.05,Radial Velocity
+CoRoT-18 b,2495.0,14.868,Gas Giant,2011,3.47,Jupiter,1.31,Jupiter,0.0295,0.005201916,0.08,Transit
+Kepler-418 c,3270.0,14.824,Neptune-like,2021,23.7,Earth,0.466,Jupiter,0.1024,0.03340178,0.0,Transit
+Kepler-308 b,4358.0,16.019,Neptune-like,2014,5.14,Earth,2.12,Earth,0.09,0.026557151,0.0,Transit
+Kepler-1611 b,2963.0,14.627,Terrestrial,2016,0.457,Earth,0.81,Earth,0.0586,0.014236824,0.0,Transit
+Kepler-1598 b,2022.0,13.929,Terrestrial,2016,0.809,Earth,0.95,Earth,0.0527,0.011772759,0.0,Transit
+Kepler-474 b,2745.0,13.629,Neptune-like,2016,9.59,Earth,0.273,Jupiter,0.0606,0.015605749,0.0,Transit
+K2-295 b,759.0,13.8941,Gas Giant,2018,0.335,Jupiter,0.897,Jupiter,0.0451,0.0109514035,0.0,Transit
+WASP-83 b,884.0,12.312,Gas Giant,2015,0.3,Jupiter,1.04,Jupiter,0.059,0.0136892535,0.0,Transit
+Kepler-368 c,2515.0,12.946,Neptune-like,2014,14.3,Earth,0.346,Jupiter,0.36,0.1982204,0.0,Transit
+HD 66428 b,174.0,8.25,Gas Giant,2005,10.78131,Jupiter,1.11,Jupiter,3.39291,6.2,0.47,Radial Velocity
+Kepler-405 b,3474.0,16.181,Super Earth,2014,4.98,Earth,2.08,Earth,0.095,0.02902122,0.0,Transit
+Lupus-TR-3 b,2523.0,19.6202,Gas Giant,2007,0.81,Jupiter,0.89,Jupiter,0.0464,0.010677618,0.0,Transit
+HD 156279 b,118.0,8.07,Gas Giant,2011,9.42403,Jupiter,1.12,Jupiter,0.501896,0.36522928,0.65,Radial Velocity
+Kepler-813 b,2740.0,14.646,Neptune-like,2016,5.22,Earth,2.14,Earth,0.1439,0.05229295,0.0,Transit
+GJ 3323 c,18.0,12.57,Super Earth,2017,2.31,Earth,1.32,Earth,0.1264,0.11088296,0.17,Radial Velocity
+HD 142 b,85.0,5.7,Gas Giant,2001,1.24444,Jupiter,1.22,Jupiter,1.038376,0.9620808,0.16,Radial Velocity
+Kepler-133 b,2132.0,12.896,Super Earth,2014,3.75,Earth,1.76,Earth,0.083,0.022176592,0.0,Transit
+Kepler-988 b,995.0,15.578,Super Earth,2016,4.94,Earth,2.07,Earth,0.1085,0.04873374,0.0,Transit
+Kepler-1159 b,3959.0,14.678,Neptune-like,2016,6.21,Earth,0.211,Jupiter,0.1603,0.062149215,0.0,Transit
+Kepler-1561 b,2737.0,14.734,Super Earth,2016,1.32,Earth,1.09,Earth,0.0194,0.0027378509,0.0,Transit
+GJ 9066 c,15.0,12.71,Gas Giant,2020,0.21,Jupiter,0.856,Jupiter,0.88,2.1,0.46,Radial Velocity
+Kepler-145 b,1849.0,11.977,Neptune-like,2013,37.1,Earth,0.236,Jupiter,0.1699,0.06297057,0.43,Transit
+Kepler-460 c,4156.0,13.834,Neptune-like,2016,26.1,Earth,0.492,Jupiter,0.7211,0.602601,0.0,Transit
+Kepler-819 b,2167.0,15.402,Neptune-like,2016,8.05,Earth,0.246,Jupiter,0.1894,0.09089665,0.0,Transit
+Kepler-935 b,1539.0,15.01,Super Earth,2016,2.39,Earth,1.35,Earth,0.0527,0.013415469,0.0,Transit
+Kepler-226 c,3197.0,15.563,Super Earth,2014,0.142,Jupiter,0.203,Jupiter,0.058,0.01451061,0.0,Transit
+LP 791-18 c,86.0,16.91,Neptune-like,2019,5.95,Earth,0.206,Jupiter,0.029392,0.0136892535,0.0,Transit
+HD 66428 c,174.0,8.25,Gas Giant,2021,2.4173,Jupiter,1.18,Jupiter,9.418207,28.7,0.21,Radial Velocity
+WASP-139 b,693.0,12.456,Neptune-like,2016,37.18611,Earth,0.8,Jupiter,0.062,0.01615332,0.0,Transit
+Kepler-1806 b,3190.0,16.173,Neptune-like,2021,6.15,Earth,0.21,Jupiter,0.0813,0.024640657,0.0,Transit
+TOI-2202 b,770.0,13.004,Gas Giant,2021,0.978,Jupiter,1.01,Jupiter,0.09564,0.032580424,0.04,Transit
+Teegarden's Star c,12.0,15.13,Super Earth,2019,1.11,Earth,1.04,Earth,0.0443,0.031211497,0.0,Radial Velocity
+Kepler-235 e,1396.0,16.567,Neptune-like,2014,5.56,Earth,2.22,Earth,0.213,0.12648872,0.0,Transit
+Kepler-1363 b,1767.0,15.454,Super Earth,2016,2.1,Earth,1.25,Earth,0.0363,0.007939767,0.0,Transit
+K2-63 c,1688.0,12.98,Neptune-like,2016,14.5,Earth,0.348,Jupiter,0.189,0.069815196,0.0,Transit
+Kepler-1758 b,5181.0,15.119,Neptune-like,2021,7.13,Earth,0.229,Jupiter,0.0919,0.027378507,0.0,Transit
+Kepler-392 b,2223.0,13.528,Terrestrial,2014,0.972,Earth,1.0,Earth,0.059,0.01451061,0.0,Transit
+Kepler-1940 b,2605.0,15.674,Super Earth,2021,3.01,Earth,1.547,Earth,0.0525,0.0136892535,0.0,Transit
+Kepler-1497 b,3660.0,15.707,Super Earth,2016,3.39,Earth,1.66,Earth,0.0817,0.023819301,0.0,Transit
+GJ 676 A c,52.0,9.58,Gas Giant,2016,13.4381,Jupiter,1.1,Jupiter,9.67808,38.1,0.3,Radial Velocity
+K2-54 b,571.0,14.542,Super Earth,2016,1.6,Earth,1.15,Earth,0.0671,0.026830938,0.0,Transit
+Kepler-1909 b,2491.0,15.933,Super Earth,2021,1.33,Earth,1.092,Earth,0.0306,0.006570842,0.0,Transit
+Kepler-1491 b,6738.0,15.796,Super Earth,2016,2.89,Earth,1.51,Earth,0.127,0.045448326,0.0,Transit
+HD 96700 d,83.0,6.51,Neptune-like,2021,12.7,Earth,0.322,Jupiter,0.424,0.28336754,0.27,Radial Velocity
+Kepler-295 b,5543.0,14.631,Super Earth,2014,1.98,Earth,1.22,Earth,0.099,0.034496922,0.0,Transit
+Kepler-54 d,886.0,16.282,Super Earth,2014,2.96,Earth,1.53,Earth,0.126,0.057494868,0.0,Transit
+K2-72 d,217.0,15.37,Super Earth,2016,1.01,Earth,1.01,Earth,0.05,0.021355236,0.11,Transit
+Kepler-135 b,2028.0,12.794,Super Earth,2014,3.93,Earth,1.81,Earth,0.067,0.016427105,0.0,Transit
+HD 106515 A b,111.0,7.971,Gas Giant,2012,11.0719,Jupiter,1.11,Jupiter,4.496414,9.8,0.56,Radial Velocity
+Kepler-1266 b,2770.0,16.016,Neptune-like,2016,7.18,Earth,0.23,Jupiter,0.1689,0.078028746,0.0,Transit
+Kepler-426 b,2752.0,15.032,Gas Giant,2014,0.34,Jupiter,1.09,Jupiter,0.0414,0.008761123,0.18,Transit
+DMPP-1 d,204.0,7.98,Super Earth,2019,3.35,Earth,1.65,Earth,0.0422,0.007939767,0.07,Radial Velocity
+Kepler-1142 b,4154.0,14.505,Super Earth,2016,2.76,Earth,1.47,Earth,0.1343,0.050102666,0.0,Transit
+K2-149 b,403.0,14.543,Super Earth,2018,3.33,Earth,1.64,Earth,0.083,0.030937715,0.0,Transit
+Kepler-1559 b,2006.0,14.549,Terrestrial,2016,0.299,Earth,0.72,Earth,0.018,0.0027378509,0.0,Transit
+TOI-1278 b,247.0,13.502,Gas Giant,2021,18.5,Jupiter,1.09,Jupiter,0.095,0.039698835,0.01,Transit
+Kepler-1010 b,1890.0,14.964,Neptune-like,2016,5.99,Earth,0.207,Jupiter,0.193,0.09390828,0.0,Transit
+NGTS-20 b,1249.0,11.233,Gas Giant,2022,2.98,Jupiter,1.07,Jupiter,0.313,0.14839152,0.43,Transit
+Kepler-374 c,4128.0,14.701,Super Earth,2014,1.37,Earth,1.1,Earth,0.042,0.009034907,0.0,Transit
+HD 457 b,180.0,7.72,Gas Giant,2022,23.8334,Jupiter,1.07,Jupiter,15.443431,55.7,0.57,Radial Velocity
+GJ 15 A b,12.0,8.09,Super Earth,2014,3.03,Earth,1.55,Earth,0.072,0.031211497,0.09,Radial Velocity
+Kepler-50 c,816.0,10.544,Neptune-like,2012,8.2,Earth,2.17,Earth,0.087,0.025735795,0.0,Transit
+Kepler-325 c,2685.0,15.175,Neptune-like,2014,6.99,Earth,0.227,Jupiter,0.105,0.03504449,0.0,Transit
+Kepler-58 b,3162.0,15.086,Neptune-like,2012,35.5,Earth,0.248,Jupiter,0.0927,0.027926078,0.0,Transit
+HD 4308 b,72.0,6.55,Neptune-like,2005,15.8915,Earth,0.368,Jupiter,0.12,0.042710472,0.0,Radial Velocity
+TOI-1749 c,325.0,13.86,Neptune-like,2021,14.0,Earth,2.12,Earth,0.0443,0.0123203285,0.019,Transit
+Kepler-1073 d,2642.0,14.749,Super Earth,2021,2.82,Earth,1.488,Earth,0.0352,0.0068446267,0.0,Transit
+K2-229 c,335.0,10.985,Super Earth,2018,21.3,Earth,2.03,Earth,0.0769,0.022724163,0.0,Transit
+HD 192310 b,29.0,5.73,Neptune-like,2011,16.9,Earth,0.381,Jupiter,0.32,0.20451744,0.13,Radial Velocity
+Kepler-1792 b,1961.0,15.566,Neptune-like,2021,6.89,Earth,0.225,Jupiter,0.0488,0.011498973,0.0,Transit
+Kepler-1388 c,1480.0,16.43,Neptune-like,2016,5.73,Earth,0.202,Jupiter,0.0519,0.015058179,0.0,Transit
+WASP-159 b,2334.0,12.836,Gas Giant,2018,0.55,Jupiter,1.38,Jupiter,0.0538,0.010403832,0.0,Transit
+WASP-127 b,520.0,10.148,Gas Giant,2016,0.1647,Jupiter,1.311,Jupiter,0.0484,0.011498973,0.0,Transit
+Kepler-1163 b,1561.0,12.208,Super Earth,2016,1.08,Earth,1.03,Earth,0.0685,0.01670089,0.0,Transit
+Kepler-1325 b,3175.0,15.311,Neptune-like,2016,8.55,Earth,0.255,Jupiter,0.2004,0.09281315,0.0,Transit
+Kepler-326 c,1591.0,13.734,Super Earth,2014,17.4,Earth,1.4,Earth,0.051,0.012594113,0.0,Transit
+Kepler-976 b,3302.0,15.861,Neptune-like,2016,14.9,Earth,0.353,Jupiter,0.4217,0.29021218,0.0,Transit
+HD 38529 c,138.0,5.92848,Gas Giant,2000,10.44736,Jupiter,1.11,Jupiter,3.224617,5.8,0.36,Radial Velocity
+CoRoT-10 b,1104.0,15.293,Gas Giant,2010,2.75,Jupiter,0.97,Jupiter,0.1055,0.03613963,0.53,Transit
+HATS-32 b,2431.0,14.386,Gas Giant,2016,0.92,Jupiter,1.249,Jupiter,0.04024,0.007665982,0.471,Transit
+Kepler-1305 b,5138.0,15.834,Super Earth,2016,4.19,Earth,1.88,Earth,0.1109,0.037234772,0.0,Transit
+Kepler-354 d,1807.0,15.771,Super Earth,2014,2.07,Earth,1.24,Earth,0.146,0.066255994,0.0,Transit
+WASP-41 b,533.0,11.632,Gas Giant,2012,0.85,Jupiter,1.1,Jupiter,0.04022,0.008487337,0.0,Transit
+47 Ursae Majoris d,45.0,5.03352,Gas Giant,2009,1.64,Jupiter,1.2,Jupiter,11.6,38.4,0.16,Radial Velocity
+XO-4 b,889.0,10.814,Gas Giant,2008,1.42,Jupiter,1.25,Jupiter,0.05524,0.011225188,0.0,Transit
+Kepler-176 c,1720.0,14.767,Neptune-like,2014,23.0,Earth,0.232,Jupiter,0.102,0.03504449,0.0,Transit
+Kepler-615 b,1076.0,14.623,Super Earth,2016,3.68,Earth,1.74,Earth,0.085,0.028473647,0.0,Transit
+Kepler-571 b,2361.0,14.951,Neptune-like,2016,7.46,Earth,0.236,Jupiter,0.0546,0.013141684,0.0,Transit
+HD 155918 b,90.0,7.0,Neptune-like,2022,7.50192,Earth,0.236,Jupiter,0.030046,0.005201916,-0.08,Radial Velocity
+HD 158038 b,309.0,7.47,Gas Giant,2011,1.53,Jupiter,1.21,Jupiter,1.5,1.4,0.29,Radial Velocity
+Kepler-728 b,5758.0,15.585,Neptune-like,2016,11.1,Earth,0.298,Jupiter,0.0625,0.015605749,0.0,Transit
+Kepler-1670 b,6739.0,15.743,Neptune-like,2020,11.2,Earth,0.299,Jupiter,0.1528,0.056125943,0.0,Transit
+Kepler-406 c,1187.0,12.603,Super Earth,2014,2.71,Earth,0.85,Earth,0.0552,0.012594113,0.0,Transit
+Kepler-296 e,545.0,16.363,Super Earth,2014,2.96,Earth,1.53,Earth,0.169,0.09336071,0.33,Transit
+TOI-969 c,252.0,11.646,Gas Giant,2022,11.3,Jupiter,1.11,Jupiter,2.52,4.7,0.63,Radial Velocity
+K2-278 b,2565.0,13.446,Neptune-like,2018,9.17,Earth,0.266,Jupiter,0.0488,0.009034907,0.0,Transit
+Kepler-210 c,759.0,14.126,Neptune-like,2014,12.8,Earth,0.323,Jupiter,0.07,0.021902807,0.0,Transit
+Kepler-1755 b,3205.0,14.544,Neptune-like,2021,29.4,Earth,0.528,Jupiter,0.1668,0.0678987,0.0,Transit
+Kepler-42 c,131.0,16.7,Terrestrial,2011,0.315,Earth,0.73,Earth,0.006,0.0013689254,0.0,Transit
+HATS-72 b,416.0,12.324,Gas Giant,2020,39.85588,Earth,0.722,Jupiter,0.066517,0.019986311,0.013,Transit
+TrES-5 b,1175.0,13.677,Gas Giant,2011,1.79,Jupiter,1.194,Jupiter,0.02459,0.0041067763,0.03,Transit
+Kepler-842 b,1738.0,15.363,Super Earth,2016,3.19,Earth,1.6,Earth,0.0204,0.003285421,0.0,Transit
+Kepler-132 d,1140.0,11.922,Super Earth,2014,3.02,Earth,1.55,Earth,0.136,0.049281314,0.0,Transit
+WASP-26 b,824.0,11.297,Gas Giant,2010,0.85,Jupiter,1.21,Jupiter,0.04,0.007665982,0.0,Transit
+HD 154857 c,207.0,7.24,Gas Giant,2014,2.58,Jupiter,1.18,Jupiter,5.36,9.5,0.06,Radial Velocity
+Kepler-164 d,2906.0,14.379,Neptune-like,2014,6.57,Earth,0.219,Jupiter,0.187,0.07939767,0.0,Transit
+Kepler-522 b,2085.0,12.22,Gas Giant,2016,38.2,Earth,0.616,Jupiter,0.2551,0.10568104,0.0,Transit
+Kepler-253 b,2735.0,15.778,Super Earth,2014,3.29,Earth,1.63,Earth,0.046,0.010403832,0.0,Transit
+HD 155918 c,90.0,7.0,Gas Giant,2022,5.8203,Jupiter,1.14,Jupiter,13.125939,47.1,0.07,Radial Velocity
+Kepler-1085 b,4451.0,15.273,Gas Giant,2016,0.13,Jupiter,0.644,Jupiter,0.7391,0.6004107,0.0,Transit
+WASP-119 b,987.0,12.314,Gas Giant,2016,1.23,Jupiter,1.4,Jupiter,0.0363,0.0068446267,0.058,Transit
+HD 180617 b,19.0,9.12,Neptune-like,2018,12.214,Earth,0.315,Jupiter,0.343,0.2899384,0.1,Radial Velocity
+Kepler-1011 b,2403.0,15.294,Neptune-like,2016,8.6,Earth,0.256,Jupiter,0.0633,0.015879534,0.0,Transit
+HAT-P-12 b,466.0,12.665,Gas Giant,2009,0.211,Jupiter,0.959,Jupiter,0.0384,0.008761123,0.0,Transit
+Kepler-1798 b,1289.0,16.391,Neptune-like,2021,5.94,Earth,0.206,Jupiter,0.1082,0.046269678,0.0,Transit
+Kepler-825 b,2635.0,14.296,Super Earth,2016,2.96,Earth,1.53,Earth,0.0453,0.010403832,0.0,Transit
+HD 203473 b,237.0,8.23,Gas Giant,2018,7.8,Jupiter,1.12,Jupiter,2.73,4.3,0.29,Radial Velocity
+Kepler-81 b,1136.0,15.258,Super Earth,2012,17.2,Earth,0.216,Jupiter,0.0522,0.016427105,0.0,Transit
+Kepler-1905 b,3430.0,15.086,Super Earth,2021,2.69,Earth,1.446,Earth,0.0451,0.009308693,0.0,Transit
+TOI-1266 b,117.0,12.941,Super Earth,2020,13.5,Earth,0.211,Jupiter,0.0736,0.029842572,0.09,Transit
+HD 20003 b,136.0,8.39,Neptune-like,2019,11.66,Earth,0.306,Jupiter,0.0974,0.03230664,0.36,Radial Velocity
+HD 217850 b,215.0,8.520001,Gas Giant,2018,21.6,Jupiter,1.08,Jupiter,4.56,9.6,0.76,Radial Velocity
+Kepler-434 b,3988.0,14.49,Gas Giant,2015,2.86,Jupiter,1.13,Jupiter,0.1143,0.035318274,0.13,Transit
+Kepler-387 b,2613.0,14.129,Super Earth,2014,1.08,Earth,1.03,Earth,0.068,0.018617386,0.0,Transit
+Kepler-1468 d,6195.0,15.111,Neptune-like,2021,11.1,Earth,0.297,Jupiter,0.1456,0.053661875,0.0,Transit
+Wolf 1061 c,14.0,10.1,Super Earth,2015,3.41,Earth,1.66,Earth,0.089,0.049007528,0.11,Radial Velocity
+Kepler-574 b,2228.0,14.671,Neptune-like,2016,6.3,Earth,0.213,Jupiter,0.0723,0.021081451,0.0,Transit
+HD 72892 b,227.0,8.83,Gas Giant,2016,5.46348,Jupiter,1.14,Jupiter,0.227825,0.107871324,0.42,Radial Velocity
+Kepler-238 b,5868.0,15.297,Super Earth,2014,3.64,Earth,1.73,Earth,0.034,0.0057494864,0.0,Transit
+Kepler-1903 b,5791.0,15.456,Neptune-like,2021,5.85,Earth,0.204,Jupiter,0.1321,0.04681725,0.0,Transit
+BD+55 362 b,171.0,9.38,Gas Giant,2021,0.72,Jupiter,1.25,Jupiter,0.78,0.7271732,0.27,Radial Velocity
+Kepler-755 b,1302.0,14.277,Super Earth,2016,3.75,Earth,1.76,Earth,0.0214,0.003559206,0.0,Transit
+Kepler-692 b,3234.0,15.676,Neptune-like,2016,9.85,Earth,0.277,Jupiter,0.1495,0.059685145,0.0,Transit
+Kepler-120 b,1268.0,14.995,Super Earth,2014,8.5,Earth,2.15,Earth,0.055,0.017248461,0.0,Transit
+Kepler-192 d,2126.0,14.308,Super Earth,2016,1.04,Earth,1.02,Earth,0.0668,0.01779603,0.0,Transit
+Kepler-915 b,2770.0,13.314,Super Earth,2016,2.86,Earth,1.5,Earth,0.0566,0.012594113,0.0,Transit
+HD 62364 b,173.0,7.32,Gas Giant,2022,17.42688,Jupiter,1.09,Jupiter,18.992329,75.1,0.86,Radial Velocity
+Kepler-625 c,2481.0,13.395,Super Earth,2016,1.16,Earth,1.05,Earth,0.0508,0.011498973,0.0,Transit
+K2-240 c,238.0,13.372,Super Earth,2018,3.89,Earth,1.8,Earth,0.1159,0.056125943,0.0,Transit
+HATS-63 b,2033.0,13.992,Gas Giant,2018,0.96,Jupiter,1.207,Jupiter,0.04026,0.008487337,0.14,Transit
+Kepler-1823 b,2365.0,13.477,Super Earth,2021,5.0,Earth,2.086,Earth,0.1528,0.057768654,0.0,Transit
+Kepler-283 b,1527.0,16.216,Neptune-like,2014,5.18,Earth,2.13,Earth,0.082,0.030116359,0.0,Transit
+Kepler-1833 b,1930.0,12.645,Super Earth,2021,2.24,Earth,1.3,Earth,0.0771,0.01889117,0.0,Transit
+WASP-76 b,634.0,9.518,Gas Giant,2016,0.92,Jupiter,1.83,Jupiter,0.033,0.004928131,0.0,Transit
+Kepler-251 c,3016.0,15.541,Neptune-like,2014,8.1,Earth,0.247,Jupiter,0.122,0.04517454,0.0,Transit
+Kepler-154 f,2985.0,14.646,Super Earth,2016,2.86,Earth,1.5,Earth,0.0871,0.027104722,0.0,Transit
+Kepler-104 b,1307.0,12.697,Super Earth,2014,19.6,Earth,0.277,Jupiter,0.094,0.031211497,0.0,Transit
+Kepler-712 b,2846.0,16.161,Neptune-like,2016,11.5,Earth,0.304,Jupiter,0.1378,0.057494868,0.0,Transit
+Kepler-659 b,2357.0,15.758,Neptune-like,2016,6.8,Earth,0.223,Jupiter,0.1204,0.048459962,0.0,Transit
+Kepler-1762 b,5427.0,15.239,Neptune-like,2021,8.05,Earth,0.246,Jupiter,0.204,0.080766596,0.0,Transit
+GJ 433 b,30.0,9.81,Neptune-like,2011,6.043,Earth,0.208,Jupiter,0.062,0.020260096,0.04,Radial Velocity
+K2-35 c,824.0,14.166,Super Earth,2016,4.38,Earth,1.93,Earth,0.055,0.015331964,0.12,Transit
+HIP 65407 c,202.0,9.38,Gas Giant,2016,0.784,Jupiter,1.24,Jupiter,0.316,0.18425737,0.12,Radial Velocity
+WASP-97 b,493.0,10.57,Gas Giant,2014,1.36,Jupiter,1.14,Jupiter,0.03303,0.0057494864,0.0,Transit
+Kepler-250 b,2481.0,15.819,Super Earth,2014,1.51,Earth,1.13,Earth,0.048,0.011225188,0.0,Transit
+HATS-61 b,2217.0,13.352,Gas Giant,2018,3.4,Jupiter,1.195,Jupiter,0.07908,0.021355236,0.09,Transit
+HD 140901 c,50.0,6.01,Gas Giant,2022,5.30264,Jupiter,1.14,Jupiter,7.343138,20.3,0.61,Radial Velocity
